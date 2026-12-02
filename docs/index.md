@@ -1,6 +1,6 @@
 # Arquitectura de gobierno de datos e IA
 
-Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.1.0; reglas ejecutables 1.0.0. La base es candidata hasta aprobación.
+Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.2.0; reglas ejecutables 1.0.0. La base es candidata hasta aprobación.
 
 ## Guía de inicio
 
@@ -103,8 +103,11 @@ Framework canónico de políticas, controles y conocimiento para equipos de dato
 
 ## Perfiles y artefactos
 
+- [Perfil Agile: gobierno integrado al delivery](13-perfiles/agile.md)
 - [Artefactos operativos: generar solo lo aplicable](13-perfiles/artefactos.md)
-- [Traditional y Agile: aplicación de un solo framework](13-perfiles/traditional-agile.md)
+- [Traditional y Agile: selección del perfil](13-perfiles/comparison.md)
+- [Perfiles de implementación](13-perfiles/index.md)
+- [Perfil Traditional: revisiones formales por etapa](13-perfiles/traditional.md)
 
 ## Ejemplo integrado
 

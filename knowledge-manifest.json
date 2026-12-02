@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://github.com/edgarrth/arquitectura-gobierno-IA",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "framework_id": "ax-data-ai-governance",
   "framework_version": "1.0.0",
   "framework_hash": "5f6e6e4f4e69823fe2af83a619fd3bf5b004327081d56153de427c88728b97b5",
@@ -434,6 +434,13 @@
       "size": 1616
     },
     {
+      "path": "docs/13-perfiles/agile.md",
+      "title": "Perfil Agile: gobierno integrado al delivery",
+      "topic": "13-perfiles",
+      "sha256": "af00f40a503156225d4ee8b2470fdbf74da0486a479ff9753b9677009f7e2b6f",
+      "size": 12178
+    },
+    {
       "path": "docs/13-perfiles/artefactos.md",
       "title": "Artefactos operativos: generar solo lo aplicable",
       "topic": "13-perfiles",
@@ -441,11 +448,25 @@
       "size": 1563
     },
     {
-      "path": "docs/13-perfiles/traditional-agile.md",
-      "title": "Traditional y Agile: aplicación de un solo framework",
+      "path": "docs/13-perfiles/comparison.md",
+      "title": "Traditional y Agile: selección del perfil",
       "topic": "13-perfiles",
-      "sha256": "085325bd8b75fb670eb3adea6e757c1786e52a3e742b2028e169735799edfb91",
-      "size": 1628
+      "sha256": "83b25c4a1263ad00465f436ca41823cbf4c3d393e9ec8d6e6172ae355f9f3874",
+      "size": 3385
+    },
+    {
+      "path": "docs/13-perfiles/index.md",
+      "title": "Perfiles de implementación",
+      "topic": "13-perfiles",
+      "sha256": "680352cbf591ad5b12fe110b31088c8d51f6ace2a8fcdde253a17263175c4721",
+      "size": 895
+    },
+    {
+      "path": "docs/13-perfiles/traditional.md",
+      "title": "Perfil Traditional: revisiones formales por etapa",
+      "topic": "13-perfiles",
+      "sha256": "bf0c007aff6c23c0989f2f7f6063e838ff8ed94ce5310e9b38ffd67c9be307b9",
+      "size": 12824
     },
     {
       "path": "docs/examples/payments.md",
@@ -465,15 +486,15 @@
       "path": "docs/implementation.md",
       "title": "Implementación operativa",
       "topic": "overview",
-      "sha256": "d1253abe5638c4892415f78d7e42d490b45be16f8dbb7395f9bae0f47e558b42",
-      "size": 3287
+      "sha256": "33307228e2da43c8e715556380c980f4f0cf6c2fbcee0984b38d2c4dfee0ec55",
+      "size": 3628
     },
     {
       "path": "docs/index.md",
       "title": "Arquitectura de gobierno de datos e IA",
       "topic": "overview",
-      "sha256": "fac0787d734094886a34d9b5627d3d8585f8f8e125f41f673010444da20d4ae2",
-      "size": 5993
+      "sha256": "9ee311320774c9dadd900a633704e41124afc777921432cb5da53fdb59a2b07a",
+      "size": 6182
     }
   ]
 }

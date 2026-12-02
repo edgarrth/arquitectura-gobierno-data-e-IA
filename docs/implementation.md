@@ -14,6 +14,10 @@ Calidad: medir checks elegibles, evaluados y fallidos; proporción simple por ch
 
 Registrar ficha de sistema, contexto de riesgo, fuentes y componentes versionados (modelo, prompts, memoria, herramientas, orquestación, guardrails y supervisión cuando aplican). Determinar controles según caso; separar entrenamiento, inferencia y datasets de evaluación. Para agentes productivos, acceso a datos corporativos por AI Semantic. Guardrails y HITL se implementan en la solución, no en este repositorio. El AI Release Pack reúne controles, riesgos, resultados y evidencias; no inventar aprobaciones. Reusar resultados de auditoría y seguridad y métricas compartidas. Las vistas Traditional y Agile cambian el delivery, no la suficiencia de evidencia.
 
+## Selección del perfil operativo
+
+Consultar [Traditional y Agile](13-perfiles/index.md): misma evaluación de riesgos, controles y gates; revisiones formales por etapa o evidencia continua en delivery. La clasificación efectiva determina las autoridades, no la modalidad. Fast track es coordinación abreviada, no dispensa de controles.
+
 ## Operación de las skills
 
 `framework plan` genera requisitos candidatos por activo y flujos permitidos, vinculados a la versión y hash; cada skill aplica sus responsabilidades. `ax-data-gov` congela el pack en nuevos expedientes y ofrece `semantic-check`, `semantic-context`, `exploratory-check`, `dependency-impact`, `quality-weighted`, `data-authorization`, `release-pack`. Evaluaciones previas conservan su alcance; no se reutilizan aprobaciones contra otra versión. Usar `framework import/diff/validate/activate/rollback` con JSON revisado. No es necesario mantener formatos obsoletos.

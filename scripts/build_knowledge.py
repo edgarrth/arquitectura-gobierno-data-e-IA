@@ -6,7 +6,8 @@ from pathlib import Path
 import argparse, hashlib, json, re, sys, zipfile
 ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from framework import bundled, digest
-VERSION='1.1.0'
+from build_profiles import generate_profiles
+VERSION='1.2.0'
 SOURCE='https://github.com/edgarrth/arquitectura-gobierno-IA'
 GROUPS={'01-strategy':'Estrategia','02-governance':'Gobierno','03-risk':'Riesgos y controles','04-data-governance':'Gobierno de datos','05-model-governance':'Gobierno de modelos','06-genai-agent-governance':'GenAI y agentes','07-security':'Seguridad','08-modelops':'ModelOps y operación','09-audit-compliance':'Auditoría y cumplimiento','10-kpis':'Indicadores y valor','12-reference-architecture':'Arquitecturas de referencia','13-perfiles':'Perfiles y artefactos','examples':'Ejemplo integrado'}
 
@@ -37,10 +38,11 @@ def generate(check=False):
  emit('docs/03-risk/mapeo-estandares.md',d,check)
  a=p['data_architecture'];d='# Arquitectura, flujos y acceso canónicos\n'+head+'Una regla allow indica elegibilidad declarativa por rol, capa y finalidad, no concede acceso en IAM. Denegar por defecto; aplicar identidad, clasificación, propósito, filas/columnas y autorización efectiva.\n\n'+table(['Zona','Propósito','Origen'],[(k,v['purpose'],v['origin']) for k,v in a['layers'].items()])+'\n## Flujos permitidos (condicionados a autorización y calidad)\n\n'+table(['Origen','Destinos'],[(k,', '.join(v)) for k,v in a['flows'].items()])+'\n## Retención exploratoria por defecto AX\n\n'+table(['Propósito','Días'],a['exploratory_ttl_days'].items())+'\n## Reglas de acceso\n\n'+table(['Rol','Capa','Finalidad','Efecto','Política'],[(v['role'],v['layer'],v['purpose'],v['effect'],v['policy_id']) for v in p['access_rules']])+'\nNo se autoriza una ruta que no figure en esta matriz sin revisión de la política; los agentes productivos no consumen directamente Silver o Gold, solo AI Semantic autorizado. La evaluación del motor no verifica permisos reales.\n'
  emit('docs/04-data-governance/access-matrix.md',d,check)
+ generate_profiles(p,emit,table,check)
  # Navigation generated from the documentation, no duplicate editable copies.
  docs=ROOT/'docs'; pages=[]
  for path in sorted(docs.rglob('*.md')):
-  if path.name=='index.md':continue
+  if path==docs/'index.md':continue
   rel=path.relative_to(docs).as_posix();title=next((l[2:].strip() for l in path.read_text(encoding='utf-8').splitlines() if l.startswith('# ')),path.stem);group=rel.split('/')[0] if '/' in rel else 'start';pages.append((group,rel,title))
  index='# Arquitectura de gobierno de datos e IA\n\nFramework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento '+VERSION+'; reglas ejecutables '+p['version']+'. La base es candidata hasta aprobación.\n\n'
  nav=[{'Inicio':'index.md'}]

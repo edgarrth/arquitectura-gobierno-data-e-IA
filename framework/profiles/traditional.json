@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "origin": "ax-extension",
+  "framework_id": "ax-data-ai-governance",
+  "framework_version": "1.0.0",
+  "scope": "operational-guidance-only",
+  "policy_refs": [
+    "AX-DATA-ACCESS",
+    "AX-DATA-SEM",
+    "AX-DATA-EXP",
+    "AX-AI-RISK",
+    "AX-AI-RELEASE",
+    "AX-DATA-DQ",
+    "AX-DATA-PUBLISH"
+  ],
+  "canonical_refs": {
+    "stages": "lifecycle.stages",
+    "release": "lifecycle.release_conditions",
+    "approvals": "lifecycle.approval_by_tier",
+    "risk": "risk_policy",
+    "controls": "controls",
+    "access": "access_rules"
+  },
+  "artifact": "ai-release-pack",
+  "id": "traditional",
+  "title": "Perfil Traditional: revisiones formales por etapa",
+  "goal": "Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de gestión de riesgos. Adecuado cuando el delivery requiere expedientes por etapa, compras, dependencias externas o auditoría formal. Las vistas documentales se obtienen del mismo registro, no son fuentes de verdad adicionales.",
+  "rhythm": "Revisión al completar cada hito y ante cambios materiales. El AI System Owner coordina; las autoridades se determinan por el riesgo efectivo, no por la ceremonia ni por el título de un comité. Un hito de diseño no autoriza producción.",
+  "stages": [
+    {
+      "id": "intake",
+      "review": "Revisión de alcance y clasificación inicial",
+      "entry": "Propuesta con finalidad, usuario, dominio, alcance de datos y responsable identificado.",
+      "activities": [
+        {
+          "role": "ai-system-owner",
+          "action": "Registra la ficha del caso, beneficio esperado, solución, autonomía, dependencias y criterios verificables de éxito. Declara faltantes sin asignar un tier ficticio."
+        },
+        {
+          "role": "data-owner",
+          "action": "Identifica fuentes, finalidad autorizada y sensibilidad. Señala restricciones y datos críticos."
+        },
+        {
+          "role": "risk-owner",
+          "action": "Contrasta el contexto de riesgo con la política canónica y registra escalamiento, prohibiciones y cuestiones regulatorias pendientes."
+        }
+      ],
+      "evidence": [
+        "AI System Card y referencia al inventario de activos",
+        "Contexto de riesgo, tier calculado/efectivo y justificación de escalamiento",
+        "Riesgos abiertos y responsables"
+      ],
+      "exit": "Alcance y restricciones registrados; un uso prohibido se bloquea y un contexto incompleto no puede avanzar a release. El trabajo preliminar autorizado no equivale a aprobación.",
+      "payments_example": "El agente de pagos es A1 y consulta indicadores. Impacto 3 con datos sensibles: T3 base, T2 efectivo. El dueño de pagos delimita comercios y propósito.",
+      "on_gap": "Completar información con los responsables; no inventar datos, tier ni aprobación."
+    },
+    {
+      "id": "design",
+      "review": "Revisión de arquitectura, datos y diseño de controles",
+      "entry": "Ficha y contexto de riesgo; límites del trabajo autorizados.",
+      "activities": [
+        {
+          "role": "ai-system-owner",
+          "action": "Define la arquitectura, los componentes y las decisiones de diseño (ADR si existe una decisión relevante); vincula los controles aplicables y su evidencia esperada."
+        },
+        {
+          "role": "data-steward",
+          "action": "Revisa semántica, grano, relaciones, reglas de calidad y contratos cuando hay interfaz de consumo; reutiliza el catálogo."
+        },
+        {
+          "role": "data-owner",
+          "action": "Revisa autorización por fuente y finalidad; Gold certificado para KPIs oficiales y Silver autorizado para detalle. Registra decisiones fuera del LLM."
+        },
+        {
+          "role": "security-owner",
+          "action": "Revisa amenazas, identidades, filtros, permisos, límites, aislamiento, fallos y controles HITL donde correspondan."
+        },
+        {
+          "role": "risk-owner",
+          "action": "Define tratamiento, responsables y criterios de revisión de riesgo residual."
+        }
+      ],
+      "evidence": [
+        "Plan de controles referenciado por ID y hash del pack",
+        "Diseño y decisiones necesarias; contrato semántico si aplica",
+        "Plan de evaluación, datos de prueba, criterios y estrategia de monitoreo/rollback"
+      ],
+      "exit": "Controles y método de evidencia definidos; los criterios faltantes impiden declarar la validación completa. No iniciar uso no autorizado de datos.",
+      "payments_example": "Se diseña una vista Gold para tasa oficial y una vista Silver para investigar timeouts. Se prueban joins, permisos de comercio y acceso denegado a Exploratory.",
+      "on_gap": "Devolver los riesgos o diseños sin resolver al responsable; reevaluar aplicabilidad tras cambios."
+    },
+    {
+      "id": "validation",
+      "review": "Revisión formal de resultados y suficiencia de evidencia",
+      "entry": "Versión identificada de solución, fuentes, configuración y protocolo de evaluación; entorno autorizado.",
+      "activities": [
+        {
+          "role": "ml-engineer",
+          "action": "Ejecuta pruebas de solución, reproducibilidad, regresión y evaluación de modelos/agentes según el tipo; registra entradas, versiones, resultados y límites."
+        },
+        {
+          "role": "data-engineer",
+          "action": "Ejecuta reglas de calidad, linaje, frescura y compatibilidad de esquemas; reporta cobertura y fallos críticos."
+        },
+        {
+          "role": "security-owner",
+          "action": "Comprueba permisos efectivos, aislamiento, autorización de SQL/herramientas y pruebas de abuso; no adjudica PASS por texto de un prompt."
+        },
+        {
+          "role": "independent-validator",
+          "action": "Realiza revisión independiente cuando la política lo exige, sin desarrollar el componente evaluado; verifica protocolo, muestra, umbral aprobado y evidencia."
+        },
+        {
+          "role": "risk-owner",
+          "action": "Reevalúa riesgo residual con los resultados y registra acciones abiertas."
+        }
+      ],
+      "evidence": [
+        "Resultados de controles, evaluación, calidad y seguridad; referencias a artefactos",
+        "Versiones/hashes de componentes y evidencia vigente",
+        "Riesgo residual y decisiones pendientes; excepciones autorizadas si aplican"
+      ],
+      "exit": "Resultados adjudicados; evidencia faltante es pendiente y un control crítico fallido no queda compensado por promedios. No se declara release elegible si falta una condición canónica.",
+      "payments_example": "Se prueba exactitud de SQL, tasa 2/3, acceso del comercio M001 y bloqueo de M002 para usuario no autorizado; se corrige el flujo Exploratory → AI Semantic antes de una nueva evaluación.",
+      "on_gap": "Remediar y repetir las pruebas afectadas; registrar nueva evidencia de la versión corregida."
+    },
+    {
+      "id": "release",
+      "review": "Revisión formal del expediente y decisión institucional",
+      "entry": "Expediente de la versión candidata con resultados, riesgos y preparación operativa.",
+      "activities": [
+        {
+          "role": "ai-system-owner",
+          "action": "Consolida el AI Release Pack, referencias de despliegue y plan de rollback. Solicita evaluación de elegibilidad y no altera resultados."
+        },
+        {
+          "role": "risk-owner",
+          "action": "Revisa tratamiento y escalamiento cuando corresponde; exige decisión autorizada para cualquier riesgo residual aceptado."
+        },
+        {
+          "role": "security-owner",
+          "action": "Aporta la decisión/revisión de seguridad exigida por el tier y el alcance de autorización efectiva."
+        },
+        {
+          "role": "release-approver",
+          "action": "Decide sobre la versión exacta, luego de verificar las autoridades requeridas por tier, evidencia vigente y condiciones comunes. No confundir decisión registrada con permiso técnico."
+        }
+      ],
+      "evidence": [
+        "AI Release Pack único; estado de gate y faltantes",
+        "Decisiones humanas verificadas, alcance, identidad, vigencia y segregación",
+        "Plan operativo, rollback probado cuando corresponde y referencia al despliegue"
+      ],
+      "exit": "Solo una decisión humana autorizada, con las condiciones comunes satisfechas, permite liberar según el proceso institucional. T0 bloquea. Las autoridades de los tiers se consultan en la tabla canónica.",
+      "payments_example": "Para el caso T2 se requiere security-owner, risk-owner y release-approver según el pack base; las pruebas sintéticas no son aprobaciones reales.",
+      "on_gap": "Mantener versión no liberada; completar evidencia o rediseñar. No usar fast track para omitir revisiones."
+    },
+    {
+      "id": "operation",
+      "review": "Revisión periódica y revisión extraordinaria por incidente o cambio",
+      "entry": "Versión liberada por el proceso institucional y monitoreo activo según riesgo.",
+      "activities": [
+        {
+          "role": "ai-system-owner",
+          "action": "Monitorea calidad del servicio, métricas, fallos, costos y cambios; conserva versión y trazabilidad. Coordina suspensión o rollback autorizado ante desviaciones."
+        },
+        {
+          "role": "data-product-owner",
+          "action": "Vigila contrato, frescura, calidad y disponibilidad de fuentes; avisa cambios que afecten consumidores."
+        },
+        {
+          "role": "security-owner",
+          "action": "Investiga incidentes de permisos, exposición de datos o abuso de herramientas; coordina contención."
+        },
+        {
+          "role": "risk-owner",
+          "action": "Revisa riesgo residual y necesidad de nueva clasificación ante cambio de datos, autonomía o impacto."
+        },
+        {
+          "role": "auditor",
+          "action": "Revisa expedientes y evidencia con alcance aprobado, sin sustituir ejecución ni autorización."
+        }
+      ],
+      "evidence": [
+        "Métricas operativas y cobertura; incidencias y remediaciones",
+        "Evaluación de impacto y nueva evidencia si hay cambios materiales",
+        "Decisión de continuidad, suspensión o reevaluación cuando corresponda"
+      ],
+      "exit": "Desviaciones e incidentes tienen responsable, plazo y tratamiento; los cambios de alcance vuelven a las etapas afectadas antes de liberar una nueva versión.",
+      "payments_example": "Cambio de fórmula de tasa Gold: se identifica el agente afectado, se invalidan pruebas asociadas y se repite evaluación; no se oculta detrás de un promedio.",
+      "on_gap": "Contener según el plan y escalar; volver a design/validation cuando el alcance cambia."
+    },
+    {
+      "id": "retirement",
+      "review": "Revisión formal de retiro y preservación de evidencia",
+      "entry": "Decisión propuesta de retiro, reemplazo o término de finalidad; inventario de dependencias.",
+      "activities": [
+        {
+          "role": "ai-system-owner",
+          "action": "Identifica consumidores y dependencias, acuerda transición y registra retiro; preserva trazabilidad del expediente."
+        },
+        {
+          "role": "data-owner",
+          "action": "Determina conservación de datos/artefactos conforme a la finalidad y obligación aplicable; no elimina por TTL evidencia productiva requerida."
+        },
+        {
+          "role": "data-custodian",
+          "action": "Revoca accesos, retira endpoints/jobs/índices y verifica eliminación o retención según política autorizada."
+        },
+        {
+          "role": "risk-owner",
+          "action": "Verifica riesgos residuales del retiro y dependencias abiertas."
+        }
+      ],
+      "evidence": [
+        "Plan de cierre y dependencias verificadas",
+        "Evidencia de revocación, retención y cierre autorizado",
+        "Registro final de estado"
+      ],
+      "exit": "Sin consumidores no tratados; accesos retirados y conservación verificada. El motor registra, no borra datos automáticamente.",
+      "payments_example": "Se deshabilita la identidad del agente de pagos y las vistas que eran exclusivas del agente tras revisar otros consumidores; se preserva el release pack según retención.",
+      "on_gap": "Mantener retiro pendiente hasta que dependencias y retención tengan tratamiento."
+    }
+  ],
+  "fast_track": {
+    "position": "Ruta abreviada de coordinación para casos de menor riesgo; Traditional mantiene revisión explícita del hito. La ruta es una recomendación AX, no una regla normativa ni permiso.",
+    "candidate_tiers": [
+      "T3",
+      "T4"
+    ],
+    "conditions": [
+      "Contexto completo y permitido; clasificación efectiva conocida.",
+      "Sin controles aplicables críticos fallidos, sin evidencia pendiente relevante y sin umbrales obligatorios sin aprobar.",
+      "Sin excepción o escalamiento pendiente; cambios materiales vuelven a evaluarse.",
+      "Se mantienen las condiciones y autoridades canónicas de release y la revisión de la versión."
+    ],
+    "if_not_met": "Usar la revisión ordinaria o bloquear según la política. Para T1/T2 no aplicar ruta abreviada de bajo riesgo; T0 bloquea."
+  },
+  "practices": [
+    {
+      "title": "Vistas sin duplicación",
+      "text": "Presentar un resumen por hito a partir del AI Release Pack y del catálogo enlazado; generar Word/PDF/Excel solo si un destinatario lo requiere. No solicitar copia manual de las fichas en cada comité."
+    },
+    {
+      "title": "Retorno y cambios",
+      "text": "Registrar revisión y versión. Un hallazgo reabre solo las etapas y controles afectados, no crea otro expediente independiente. Aprobaciones de versiones distintas no se reutilizan sin reevaluación."
+    },
+    {
+      "title": "Ejemplo de revisión abreviada",
+      "text": "Un asistente informativo A0, impacto 1, sin datos sensibles, decisiones críticas, acciones irreversibles ni uso prohibido se clasifica T4 con el pack base. Puede agrupar revisiones de intake/diseño; la aprobación de release por los roles canónicos y los controles aplicables siguen siendo necesarios."
+    }
+  ]
+}

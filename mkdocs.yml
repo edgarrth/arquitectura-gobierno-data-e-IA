@@ -94,7 +94,10 @@ nav:
       - "Arquitectura GenAI, RAG y agentes": "12-reference-architecture/genai-reference-architecture.md"
       - "Arquitectura de entrenamiento, serving y ModelOps": "12-reference-architecture/modelops-architecture.md"
   - "Perfiles y artefactos":
+      - "Perfil Agile: gobierno integrado al delivery": "13-perfiles/agile.md"
       - "Artefactos operativos: generar solo lo aplicable": "13-perfiles/artefactos.md"
-      - "Traditional y Agile: aplicación de un solo framework": "13-perfiles/traditional-agile.md"
+      - "Traditional y Agile: selección del perfil": "13-perfiles/comparison.md"
+      - "Perfiles de implementación": "13-perfiles/index.md"
+      - "Perfil Traditional: revisiones formales por etapa": "13-perfiles/traditional.md"
   - "Ejemplo integrado":
       - "Ejemplo integral: gobierno de pagos y agente SQL": "examples/payments.md"
