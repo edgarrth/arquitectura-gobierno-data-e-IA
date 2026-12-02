@@ -1,6 +1,6 @@
 # Arquitectura de gobierno de datos e IA
 
-Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.2.0; reglas ejecutables 1.0.0. La base es candidata hasta aprobación.
+Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.3.0; reglas ejecutables 1.0.1. La base es candidata hasta aprobación.
 
 ## Guía de inicio
 
@@ -35,12 +35,20 @@ Framework canónico de políticas, controles y conocimiento para equipos de dato
 ## Gobierno de datos
 
 - [Arquitectura, flujos y acceso canónicos](04-data-governance/access-matrix.md)
+- [Certificación interna y publicación de datos](04-data-governance/data-certification.md)
 - [Dominios, glosario y datos críticos](04-data-governance/data-domains.md)
+- [Correspondencia de la metodología con ax-data-gov](04-data-governance/data-gov-skill-operations.md)
+- [Indicadores operativos de gobierno de datos](04-data-governance/data-governance-kpis.md)
+- [Estrategia y modelo operativo de gobierno de datos](04-data-governance/data-governance-strategy.md)
+- [Ciclo de vida de datos: Traditional y Agile](04-data-governance/data-lifecycle-profiles.md)
 - [Linaje y análisis de impacto](04-data-governance/data-lineage-standard.md)
+- [Onboarding y registro de activos de datos](04-data-governance/data-onboarding.md)
 - [Política de uso y protección de datos](04-data-governance/data-policy-for-ai.md)
 - [Productos y contratos de datos](04-data-governance/data-products-contracts.md)
 - [Calidad de datos: reglas y medición](04-data-governance/data-quality-framework.md)
+- [Retención, archivo, disposición y ciclo de vida de datos](04-data-governance/data-retention-lifecycle.md)
 - [Registro de activos y metadatos](04-data-governance/dataset-registry.md)
+- [Gobierno de datos maestros y de referencia (MDM/RDM)](04-data-governance/master-reference-data.md)
 - [Privacidad y protección de datos sensibles](04-data-governance/pii-protection-standard.md)
 - [Incidencias de calidad y remediación](04-data-governance/quality-remediation.md)
 

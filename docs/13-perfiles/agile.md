@@ -2,9 +2,9 @@
 
 > Guía operativa propia AX, generada desde `framework/profiles/`. No es una metodología oficial de DAMA, DCAM, ISO ni NIST. No modifica el framework ejecutable; los controles, gates y aprobaciones se resuelven desde el pack efectivo.
 
-[Controles canónicos](../03-risk/ai-controls-catalog.md) · [Riesgo y escalamiento](../03-risk/ai-risk-scoring-matrix.md) · [Roles y aprobaciones](../02-governance/ai-decision-rights-raci.md) · [Arquitectura y acceso](../04-data-governance/access-matrix.md) · [Caso integral de pagos](../examples/payments.md) · [Artefactos](artefactos.md).
+[Controles canónicos](../03-risk/ai-controls-catalog.md) · [Riesgo y escalamiento](../03-risk/ai-risk-scoring-matrix.md) · [Roles y aprobaciones](../02-governance/ai-decision-rights-raci.md) · [Arquitectura y acceso](../04-data-governance/access-matrix.md) · [Caso integral de pagos](../examples/payments.md) · [Artefactos](artefactos.md) · [Ciclo de vida de datos](../04-data-governance/data-lifecycle-profiles.md).
 
-Integrar gobierno en el flujo de producto con la mínima documentación útil y evidencia acumulativa. Adecuado para squads y releases frecuentes. La ficha y el AI Release Pack se actualizan sobre la misma identidad de solución y versión; el backlog referencia controles, no crea políticas nuevas.
+Integrar gobierno en el flujo de producto con la mínima documentación útil y evidencia acumulativa. Adecuado para squads y releases frecuentes. La ficha y el AI Release Pack se actualizan sobre la misma identidad de solución y versión; el backlog referencia controles, no crea políticas nuevas. Los activos de datos sin IA utilizan su expediente de activo/producto y certificación interna cuando corresponda; la clasificación por tier y AI Release Pack son propios de soluciones IA. Consultar la guía de ciclo de vida de datos.
 
 **Ritmo:** Discovery y refinement completan alcance y requisitos; cada cambio entrega evidencia con CI/CD cuando es automatizable. Revisiones especializadas ocurren cuando se detecta riesgo o faltantes; la decisión de release sigue siendo humana y proporcional al tier. No imponer una ceremonia, comité o documento por sprint.
 
@@ -17,11 +17,13 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 | ai-system-owner | Registra el caso en la ficha y acuerda objetivo, criterios de aceptación y responsable; incorpora faltantes al backlog. |
 | data-owner | Identifica fuentes y restricciones, propósito permitido y sensibilidad antes de iniciar exploración. |
 | risk-owner | Determina contexto y tier efectivo cuando exista evidencia; bloquea usos prohibidos y escala dudas. |
+| data-owner | Identificar y validar dominio, finalidad, owner/steward y consumidores del activo. |
 
 **Evidencia aplicable:**
 
 - Ficha única con contexto y referencias a activos
 - Tier y justificación o pendiente; backlog de decisiones
+- Registro de datos, dominio, CDE y faltantes aplicables
 
 **Punto de revisión / salida:** Definition of Ready de discovery: alcance, dueño y límites identificados; la incertidumbre tiene responsable y no implica habilitar producción.
 
@@ -40,12 +42,14 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 | data-owner | Valida intención de uso y autorización de Silver/Gold y documentos; requiere Gold para la definición oficial si existe. |
 | security-owner | Acompaña threat modeling y define pruebas de permisos, límites y HITL cuando corresponde. |
 | risk-owner | Alinea tratamiento del riesgo y escalamiento con el backlog y acuerdos de aceptación. |
+| data-steward | Vincular CDE, glosario, calidad, clasificación, linaje, retención y contrato cuando aplique. |
 
 **Evidencia aplicable:**
 
 - Plan de controles por ID y referencias en backlog
 - Contratos y modelo semántico cuando aplican
 - Protocolo de evaluación, pruebas y monitoreo por versión
+- Esquema, glosario, reglas DQ, linaje, retención y contrato cuando aplique
 
 **Punto de revisión / salida:** Definition of Ready de implementación: alcance e inputs autorizados, controles y criterios de aceptación identificados. Umbrales pendientes se resuelven antes de gate; no inventar valores.
 
@@ -64,12 +68,14 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 | security-owner | Revisa evidencias de autorización efectiva, ataques, límites y segregación; solicita pruebas adicionales si falta cobertura. |
 | independent-validator | Realiza revisión independiente cuando la política canónica la exige; usa evidencia acumulada, no reemplaza la validación con una demo. |
 | risk-owner | Reevalúa el riesgo residual conforme se completan los controles; registra pendientes. |
+| data-engineer | Ejecutar pruebas de datos y entregar resultados versionados; importar evidencia de controles no automatizados. |
 
 **Evidencia aplicable:**
 
 - Resultados de pipeline vinculados a commit, datos y versión de solución
 - Evidencia de controles y revisión de resultados externos
 - Riesgos, incidencias y remediación actualizados en el expediente
+- Resultados de datos y revisión de cobertura y dependencias
 
 **Punto de revisión / salida:** Definition of Done del incremento: evidencia de controles aplicables disponible o brecha visible con responsable; incremento no equivale a autorización productiva. No promover con críticos fallidos.
 
@@ -87,12 +93,14 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 | risk-owner | Revisa y escala riesgo residual cuando el tier lo requiere. |
 | security-owner | Confirma revisión exigida y hallazgos de autorización del alcance; no concede permisos por completar una tarea. |
 | release-approver | Toma decisión humana por versión y alcance conforme a autoridades canónicas. El CI/CD solo aplica la decisión verificable; no genera aprobación por sí mismo. |
+| data-owner | Revisar el expediente de datos y tramitar la decisión institucional de publicación/certificación Gold según política. |
 
 **Evidencia aplicable:**
 
 - AI Release Pack consolidado
 - Resultado de gate, decisiones verificadas y trazabilidad al release
 - Evidencia de readiness operativa y rollback
+- Expediente de activo/producto y referencia a decisión/certificación de datos cuando aplica (AI Release Pack solo para IA)
 
 **Punto de revisión / salida:** Definition of Done de release: condiciones canónicas y aprobaciones por tier satisfechas; T0 bloqueado. Fast track no evita aprobación ni pruebas; un merge o pipeline verde no equivale a release autorizado.
 
@@ -110,11 +118,13 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 | data-product-owner | Vigila frescura, contratos, calidad y consumidores; informa cambios de fuentes y dependencias. |
 | security-owner | Trata incidentes de permisos, seguridad y privacidad según severidad y procedimiento institucional. |
 | risk-owner | Escala incidentes o cambios de autonomía, fuentes, modelo o impacto; vuelve a evaluar riesgo y controles. |
+| data-steward | Revisar calidad, SLO, incidencias y cambios, con revalidación por impacto. |
 
 **Evidencia aplicable:**
 
 - Resultados de monitoreo, incidentes y referencias al backlog
 - Cambios e impacto por dependencias; evidencia actualizada
+- Indicadores DQ, incidencias y evidencia de remediación
 
 **Punto de revisión / salida:** Cada alerta relevante tiene responsable y tratamiento; cambios materiales pasan de nuevo por diseño, validación y gate según impacto. No esperar un sprint para contener un incidente crítico.
 
@@ -132,11 +142,13 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 | data-owner | Define conservación aplicable a datos y evidencias de entrenamiento/release. |
 | data-custodian | Revoca identidades, accesos, índices, jobs y recursos autorizados; verifica preservación y eliminación conforme a política. |
 | risk-owner | Revisa riesgos del cierre y faltantes de evidencia. |
+| data-custodian | Coordinar revocación, archivo y disposición aprobada y preservar evidencia. |
 
 **Evidencia aplicable:**
 
 - Registro de retiro con dependencias, revocaciones y retención
 - Cierre de backlog y referencia a expediente preservado
+- Evidencia de retiro de datos, revocación, conservación y disposición
 
 **Punto de revisión / salida:** Cerrar el caso cuando no queden dependencias ni accesos sin tratamiento. No borrar expedientes por eliminar un entorno Exploratory.
 
@@ -152,7 +164,7 @@ Integrar gobierno en el flujo de producto con la mínima documentación útil y 
 - `current-evidence`
 - `authorized-human-decision`
 
-Las aprobaciones del pack base son:
+Para soluciones IA, las aprobaciones por tier del pack base son (no aplican automáticamente a un dataset puro):
 
 | Tier | Roles de aprobación |
 |---|---|

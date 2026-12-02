@@ -1,6 +1,6 @@
 # Fuentes, metodología y políticas
 
-> Generado desde `framework/framework.json` (v1.0.0); hash `5f6e6e4f4e69823fe2af83a619fd3bf5b004327081d56153de427c88728b97b5`. Pack candidato: no implica aprobación ni certificación. No editar tablas manualmente.
+> Generado desde `framework/framework.json` (v1.0.1); hash `1ac311ba45508cee6b2711e4aad759bf0799be6d1f72dd249cb306eb9c58854e`. Pack candidato: no implica aprobación ni certificación. No editar tablas manualmente.
 
 ## Precedencia
 
@@ -48,7 +48,7 @@ La precedencia se aplica por alcance. No reproduce cláusulas ni instrumentos li
 | mitre-aimm | reference | https://aimaturitymodel.mitre.org/ | maturity remains in ax-assessment | check terms |
 | iso-31000 | 2018 | https://www.iso.org/iso-31000-risk-management.html | referencia temática | licensed |
 | medallion | pattern | https://docs.databricks.com/aws/en/lakehouse/medallion | Bronze/Silver/Gold; patrón, no norma | public documentation |
-| ax | 1.0.0 | https://github.com/edgarrth/arquitectura-gobierno-IA | extensiones propias, candidatas | original AX |
+| ax | 1.0.0 | https://github.com/edgarrth/arquitectura-gobierno-data-e-IA | extensiones propias, candidatas | original AX |
 
 ## Políticas AX
 

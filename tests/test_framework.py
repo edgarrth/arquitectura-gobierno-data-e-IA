@@ -31,6 +31,6 @@ class TestFramework(unittest.TestCase):
   self.p['access_rules'].append({'role':'production-agent','layer':'silver','purpose':'analytics','effect':'allow','policy_id':self.p['policies'][0]['id']});self.assertRaises(ValueError,validate,self.p)
  def test_registry(self):
   with tempfile.TemporaryDirectory() as tmp:
-   ws=Path(tmp);self.assertEqual(execute(ws,['status'])['version'],'1.0.0');new=copy.deepcopy(self.p);new['version']='1.1.0';new['data_architecture']['exploratory_ttl_days']['poc']=20;path=ws/'candidate.json';write(path,new);execute(ws,['import','--input',str(path)]);self.assertEqual(execute(ws,['status'])['version'],'1.0.0');execute(ws,['activate','--version','1.1.0']);self.assertEqual(execute(ws,['status'])['version'],'1.1.0');execute(ws,['rollback','--version','1.0.0']);self.assertEqual(execute(ws,['status'])['version'],'1.0.0')
+   ws=Path(tmp);self.assertEqual(execute(ws,['status'])['version'],'1.0.1');new=copy.deepcopy(self.p);new['version']='1.1.0';new['data_architecture']['exploratory_ttl_days']['poc']=20;path=ws/'candidate.json';write(path,new);execute(ws,['import','--input',str(path)]);self.assertEqual(execute(ws,['status'])['version'],'1.0.1');execute(ws,['activate','--version','1.1.0']);self.assertEqual(execute(ws,['status'])['version'],'1.1.0');execute(ws,['rollback','--version','1.0.1']);self.assertEqual(execute(ws,['status'])['version'],'1.0.1')
  def test_impact(self):
   a,v,reg=self.semantic();reg['agent']={'sources':['view']};self.assertEqual(dependency_impact(reg,['source']),['agent','view'])

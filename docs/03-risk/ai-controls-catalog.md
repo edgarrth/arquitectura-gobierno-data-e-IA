@@ -1,6 +1,6 @@
 # Catálogo canónico de controles
 
-> Generado desde `framework/framework.json` (v1.0.0); hash `5f6e6e4f4e69823fe2af83a619fd3bf5b004327081d56153de427c88728b97b5`. Pack candidato: no implica aprobación ni certificación. No editar tablas manualmente.
+> Generado desde `framework/framework.json` (v1.0.1); hash `1ac311ba45508cee6b2711e4aad759bf0799be6d1f72dd249cb306eb9c58854e`. Pack candidato: no implica aprobación ni certificación. No editar tablas manualmente.
 
 Cada control conserva su ID, procedencia, alcance, condición, método y evidencia. Se selecciona por tipo y condiciones declaradas, no por el perfil de delivery. Un control derivado no es una cláusula oficial. La skill valida evidencias; los controles técnicos se ejecutan en la solución o plataforma.
 

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "origin": "ax-extension",
   "framework_id": "ax-data-ai-governance",
-  "framework_version": "1.0.0",
+  "framework_version": "1.0.1",
   "scope": "operational-guidance-only",
   "policy_refs": [
     "AX-DATA-ACCESS",
@@ -24,7 +24,7 @@
   "artifact": "ai-release-pack",
   "id": "agile",
   "title": "Perfil Agile: gobierno integrado al delivery",
-  "goal": "Integrar gobierno en el flujo de producto con la mínima documentación útil y evidencia acumulativa. Adecuado para squads y releases frecuentes. La ficha y el AI Release Pack se actualizan sobre la misma identidad de solución y versión; el backlog referencia controles, no crea políticas nuevas.",
+  "goal": "Integrar gobierno en el flujo de producto con la mínima documentación útil y evidencia acumulativa. Adecuado para squads y releases frecuentes. La ficha y el AI Release Pack se actualizan sobre la misma identidad de solución y versión; el backlog referencia controles, no crea políticas nuevas. Los activos de datos sin IA utilizan su expediente de activo/producto y certificación interna cuando corresponda; la clasificación por tier y AI Release Pack son propios de soluciones IA. Consultar la guía de ciclo de vida de datos.",
   "rhythm": "Discovery y refinement completan alcance y requisitos; cada cambio entrega evidencia con CI/CD cuando es automatizable. Revisiones especializadas ocurren cuando se detecta riesgo o faltantes; la decisión de release sigue siendo humana y proporcional al tier. No imponer una ceremonia, comité o documento por sprint.",
   "stages": [
     {
@@ -43,11 +43,16 @@
         {
           "role": "risk-owner",
           "action": "Determina contexto y tier efectivo cuando exista evidencia; bloquea usos prohibidos y escala dudas."
+        },
+        {
+          "role": "data-owner",
+          "action": "Identificar y validar dominio, finalidad, owner/steward y consumidores del activo."
         }
       ],
       "evidence": [
         "Ficha única con contexto y referencias a activos",
-        "Tier y justificación o pendiente; backlog de decisiones"
+        "Tier y justificación o pendiente; backlog de decisiones",
+        "Registro de datos, dominio, CDE y faltantes aplicables"
       ],
       "exit": "Definition of Ready de discovery: alcance, dueño y límites identificados; la incertidumbre tiene responsable y no implica habilitar producción.",
       "payments_example": "El squad registra el agente SQL de pagos (A1, impacto 3, datos sensibles): T3 base, T2 efectivo. Abre tareas para validar vistas y autorización.",
@@ -77,12 +82,17 @@
         {
           "role": "risk-owner",
           "action": "Alinea tratamiento del riesgo y escalamiento con el backlog y acuerdos de aceptación."
+        },
+        {
+          "role": "data-steward",
+          "action": "Vincular CDE, glosario, calidad, clasificación, linaje, retención y contrato cuando aplique."
         }
       ],
       "evidence": [
         "Plan de controles por ID y referencias en backlog",
         "Contratos y modelo semántico cuando aplican",
-        "Protocolo de evaluación, pruebas y monitoreo por versión"
+        "Protocolo de evaluación, pruebas y monitoreo por versión",
+        "Esquema, glosario, reglas DQ, linaje, retención y contrato cuando aplique"
       ],
       "exit": "Definition of Ready de implementación: alcance e inputs autorizados, controles y criterios de aceptación identificados. Umbrales pendientes se resuelven antes de gate; no inventar valores.",
       "payments_example": "Historias incluyen vista Silver para timeouts, Gold para KPIs, bloqueo de joins no aprobados y denegación de otros comercios.",
@@ -112,12 +122,17 @@
         {
           "role": "risk-owner",
           "action": "Reevalúa el riesgo residual conforme se completan los controles; registra pendientes."
+        },
+        {
+          "role": "data-engineer",
+          "action": "Ejecutar pruebas de datos y entregar resultados versionados; importar evidencia de controles no automatizados."
         }
       ],
       "evidence": [
         "Resultados de pipeline vinculados a commit, datos y versión de solución",
         "Evidencia de controles y revisión de resultados externos",
-        "Riesgos, incidencias y remediación actualizados en el expediente"
+        "Riesgos, incidencias y remediación actualizados en el expediente",
+        "Resultados de datos y revisión de cobertura y dependencias"
       ],
       "exit": "Definition of Done del incremento: evidencia de controles aplicables disponible o brecha visible con responsable; incremento no equivale a autorización productiva. No promover con críticos fallidos.",
       "payments_example": "El pipeline compara SQL esperado y tasa 66.67%, prueba límites de comercio, frescura, joins y denegación de Exploratory; el flujo inválido detectado genera tarea de remediación.",
@@ -143,12 +158,17 @@
         {
           "role": "release-approver",
           "action": "Toma decisión humana por versión y alcance conforme a autoridades canónicas. El CI/CD solo aplica la decisión verificable; no genera aprobación por sí mismo."
+        },
+        {
+          "role": "data-owner",
+          "action": "Revisar el expediente de datos y tramitar la decisión institucional de publicación/certificación Gold según política."
         }
       ],
       "evidence": [
         "AI Release Pack consolidado",
         "Resultado de gate, decisiones verificadas y trazabilidad al release",
-        "Evidencia de readiness operativa y rollback"
+        "Evidencia de readiness operativa y rollback",
+        "Expediente de activo/producto y referencia a decisión/certificación de datos cuando aplica (AI Release Pack solo para IA)"
       ],
       "exit": "Definition of Done de release: condiciones canónicas y aprobaciones por tier satisfechas; T0 bloqueado. Fast track no evita aprobación ni pruebas; un merge o pipeline verde no equivale a release autorizado.",
       "payments_example": "El agente de pagos es T2, por lo tanto recibe revisión especializada (security-owner, risk-owner y release-approver); no fast track T3/T4. El ejemplo no aporta evidencia de autorización real.",
@@ -174,11 +194,16 @@
         {
           "role": "risk-owner",
           "action": "Escala incidentes o cambios de autonomía, fuentes, modelo o impacto; vuelve a evaluar riesgo y controles."
+        },
+        {
+          "role": "data-steward",
+          "action": "Revisar calidad, SLO, incidencias y cambios, con revalidación por impacto."
         }
       ],
       "evidence": [
         "Resultados de monitoreo, incidentes y referencias al backlog",
-        "Cambios e impacto por dependencias; evidencia actualizada"
+        "Cambios e impacto por dependencias; evidencia actualizada",
+        "Indicadores DQ, incidencias y evidencia de remediación"
       ],
       "exit": "Cada alerta relevante tiene responsable y tratamiento; cambios materiales pasan de nuevo por diseño, validación y gate según impacto. No esperar un sprint para contener un incidente crítico.",
       "payments_example": "Si cambia el contrato Gold de tasa oficial o la cardinalidad de Silver, se abre una tarea de impacto y se invalida evidencia que ya no corresponde al nuevo alcance.",
@@ -204,11 +229,16 @@
         {
           "role": "risk-owner",
           "action": "Revisa riesgos del cierre y faltantes de evidencia."
+        },
+        {
+          "role": "data-custodian",
+          "action": "Coordinar revocación, archivo y disposición aprobada y preservar evidencia."
         }
       ],
       "evidence": [
         "Registro de retiro con dependencias, revocaciones y retención",
-        "Cierre de backlog y referencia a expediente preservado"
+        "Cierre de backlog y referencia a expediente preservado",
+        "Evidencia de retiro de datos, revocación, conservación y disposición"
       ],
       "exit": "Cerrar el caso cuando no queden dependencias ni accesos sin tratamiento. No borrar expedientes por eliminar un entorno Exploratory.",
       "payments_example": "El squad retira el agente y revoca su identidad técnica, conserva evidencia y protege vistas compartidas por otros consumidores.",

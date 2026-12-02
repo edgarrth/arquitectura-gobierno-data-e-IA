@@ -2,7 +2,7 @@
 
 > Guía operativa propia AX, generada desde `framework/profiles/`. No es una metodología oficial de DAMA, DCAM, ISO ni NIST. No modifica el framework ejecutable; los controles, gates y aprobaciones se resuelven desde el pack efectivo.
 
-[Controles canónicos](../03-risk/ai-controls-catalog.md) · [Riesgo y escalamiento](../03-risk/ai-risk-scoring-matrix.md) · [Roles y aprobaciones](../02-governance/ai-decision-rights-raci.md) · [Arquitectura y acceso](../04-data-governance/access-matrix.md) · [Caso integral de pagos](../examples/payments.md) · [Artefactos](artefactos.md).
+[Controles canónicos](../03-risk/ai-controls-catalog.md) · [Riesgo y escalamiento](../03-risk/ai-risk-scoring-matrix.md) · [Roles y aprobaciones](../02-governance/ai-decision-rights-raci.md) · [Arquitectura y acceso](../04-data-governance/access-matrix.md) · [Caso integral de pagos](../examples/payments.md) · [Artefactos](artefactos.md) · [Ciclo de vida de datos](../04-data-governance/data-lifecycle-profiles.md).
 
 Agile es el perfil predeterminado AX. La organización selecciona por contexto operativo; no por deseo de reducir controles. El caso puede declarar `profile: "agile"` o `profile: "traditional"` al ejecutar `framework plan`. Ambos obtienen los mismos riesgos, controles y flujos para el mismo contexto.
 
@@ -20,7 +20,7 @@ Agile es el perfil predeterminado AX. La organización selecciona por contexto o
 | Planificación | Hitos y revisiones formales | Discovery, refinement y backlog |
 | Evidencia | Vista de expediente por etapa | Acumulada con CI/CD y revisiones |
 | Revisión | Hito y cambio relevante | Por evento y necesidad de riesgo |
-| Artefactos | Un AI Release Pack, vistas según destinatario | Un AI Release Pack consolidado |
+| Artefactos | Expediente de datos o AI Release Pack según alcance, vistas por destinatario | Expediente de datos o AI Release Pack según alcance, consolidado |
 | Fast track | Coordinación abreviada T3/T4 | Revisión asíncrona T3/T4 |
 | Gobierno de datos e IA | Mismas políticas y metadatos | Mismas políticas y metadatos |
 
@@ -32,7 +32,7 @@ Agile es el perfil predeterminado AX. La organización selecciona por contexto o
 - `current-evidence`
 - `authorized-human-decision`
 
-Las aprobaciones del pack base son:
+Para soluciones IA, las aprobaciones por tier del pack base son (no aplican automáticamente a un dataset puro):
 
 | Tier | Roles de aprobación |
 |---|---|

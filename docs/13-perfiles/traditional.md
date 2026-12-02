@@ -2,9 +2,9 @@
 
 > Guía operativa propia AX, generada desde `framework/profiles/`. No es una metodología oficial de DAMA, DCAM, ISO ni NIST. No modifica el framework ejecutable; los controles, gates y aprobaciones se resuelven desde el pack efectivo.
 
-[Controles canónicos](../03-risk/ai-controls-catalog.md) · [Riesgo y escalamiento](../03-risk/ai-risk-scoring-matrix.md) · [Roles y aprobaciones](../02-governance/ai-decision-rights-raci.md) · [Arquitectura y acceso](../04-data-governance/access-matrix.md) · [Caso integral de pagos](../examples/payments.md) · [Artefactos](artefactos.md).
+[Controles canónicos](../03-risk/ai-controls-catalog.md) · [Riesgo y escalamiento](../03-risk/ai-risk-scoring-matrix.md) · [Roles y aprobaciones](../02-governance/ai-decision-rights-raci.md) · [Arquitectura y acceso](../04-data-governance/access-matrix.md) · [Caso integral de pagos](../examples/payments.md) · [Artefactos](artefactos.md) · [Ciclo de vida de datos](../04-data-governance/data-lifecycle-profiles.md).
 
-Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de gestión de riesgos. Adecuado cuando el delivery requiere expedientes por etapa, compras, dependencias externas o auditoría formal. Las vistas documentales se obtienen del mismo registro, no son fuentes de verdad adicionales.
+Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de gestión de riesgos. Adecuado cuando el delivery requiere expedientes por etapa, compras, dependencias externas o auditoría formal. Las vistas documentales se obtienen del mismo registro, no son fuentes de verdad adicionales. Los activos de datos sin IA utilizan su expediente de activo/producto y certificación interna cuando corresponda; la clasificación por tier y AI Release Pack son propios de soluciones IA. Consultar la guía de ciclo de vida de datos.
 
 **Ritmo:** Revisión al completar cada hito y ante cambios materiales. El AI System Owner coordina; las autoridades se determinan por el riesgo efectivo, no por la ceremonia ni por el título de un comité. Un hito de diseño no autoriza producción.
 
@@ -17,12 +17,14 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 | ai-system-owner | Registra la ficha del caso, beneficio esperado, solución, autonomía, dependencias y criterios verificables de éxito. Declara faltantes sin asignar un tier ficticio. |
 | data-owner | Identifica fuentes, finalidad autorizada y sensibilidad. Señala restricciones y datos críticos. |
 | risk-owner | Contrasta el contexto de riesgo con la política canónica y registra escalamiento, prohibiciones y cuestiones regulatorias pendientes. |
+| data-owner | Identificar y validar dominio, finalidad, owner/steward y consumidores del activo. |
 
 **Evidencia aplicable:**
 
 - AI System Card y referencia al inventario de activos
 - Contexto de riesgo, tier calculado/efectivo y justificación de escalamiento
 - Riesgos abiertos y responsables
+- Registro de datos, dominio, CDE y faltantes aplicables
 
 **Punto de revisión / salida:** Alcance y restricciones registrados; un uso prohibido se bloquea y un contexto incompleto no puede avanzar a release. El trabajo preliminar autorizado no equivale a aprobación.
 
@@ -41,12 +43,14 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 | data-owner | Revisa autorización por fuente y finalidad; Gold certificado para KPIs oficiales y Silver autorizado para detalle. Registra decisiones fuera del LLM. |
 | security-owner | Revisa amenazas, identidades, filtros, permisos, límites, aislamiento, fallos y controles HITL donde correspondan. |
 | risk-owner | Define tratamiento, responsables y criterios de revisión de riesgo residual. |
+| data-steward | Vincular CDE, glosario, calidad, clasificación, linaje, retención y contrato cuando aplique. |
 
 **Evidencia aplicable:**
 
 - Plan de controles referenciado por ID y hash del pack
 - Diseño y decisiones necesarias; contrato semántico si aplica
 - Plan de evaluación, datos de prueba, criterios y estrategia de monitoreo/rollback
+- Esquema, glosario, reglas DQ, linaje, retención y contrato cuando aplique
 
 **Punto de revisión / salida:** Controles y método de evidencia definidos; los criterios faltantes impiden declarar la validación completa. No iniciar uso no autorizado de datos.
 
@@ -65,12 +69,14 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 | security-owner | Comprueba permisos efectivos, aislamiento, autorización de SQL/herramientas y pruebas de abuso; no adjudica PASS por texto de un prompt. |
 | independent-validator | Realiza revisión independiente cuando la política lo exige, sin desarrollar el componente evaluado; verifica protocolo, muestra, umbral aprobado y evidencia. |
 | risk-owner | Reevalúa riesgo residual con los resultados y registra acciones abiertas. |
+| data-engineer | Ejecutar pruebas de datos y entregar resultados versionados; importar evidencia de controles no automatizados. |
 
 **Evidencia aplicable:**
 
 - Resultados de controles, evaluación, calidad y seguridad; referencias a artefactos
 - Versiones/hashes de componentes y evidencia vigente
 - Riesgo residual y decisiones pendientes; excepciones autorizadas si aplican
+- Resultados de datos y revisión de cobertura y dependencias
 
 **Punto de revisión / salida:** Resultados adjudicados; evidencia faltante es pendiente y un control crítico fallido no queda compensado por promedios. No se declara release elegible si falta una condición canónica.
 
@@ -88,12 +94,14 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 | risk-owner | Revisa tratamiento y escalamiento cuando corresponde; exige decisión autorizada para cualquier riesgo residual aceptado. |
 | security-owner | Aporta la decisión/revisión de seguridad exigida por el tier y el alcance de autorización efectiva. |
 | release-approver | Decide sobre la versión exacta, luego de verificar las autoridades requeridas por tier, evidencia vigente y condiciones comunes. No confundir decisión registrada con permiso técnico. |
+| data-owner | Revisar el expediente de datos y tramitar la decisión institucional de publicación/certificación Gold según política. |
 
 **Evidencia aplicable:**
 
 - AI Release Pack único; estado de gate y faltantes
 - Decisiones humanas verificadas, alcance, identidad, vigencia y segregación
 - Plan operativo, rollback probado cuando corresponde y referencia al despliegue
+- Expediente de activo/producto y referencia a decisión/certificación de datos cuando aplica (AI Release Pack solo para IA)
 
 **Punto de revisión / salida:** Solo una decisión humana autorizada, con las condiciones comunes satisfechas, permite liberar según el proceso institucional. T0 bloquea. Las autoridades de los tiers se consultan en la tabla canónica.
 
@@ -112,12 +120,14 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 | security-owner | Investiga incidentes de permisos, exposición de datos o abuso de herramientas; coordina contención. |
 | risk-owner | Revisa riesgo residual y necesidad de nueva clasificación ante cambio de datos, autonomía o impacto. |
 | auditor | Revisa expedientes y evidencia con alcance aprobado, sin sustituir ejecución ni autorización. |
+| data-steward | Revisar calidad, SLO, incidencias y cambios, con revalidación por impacto. |
 
 **Evidencia aplicable:**
 
 - Métricas operativas y cobertura; incidencias y remediaciones
 - Evaluación de impacto y nueva evidencia si hay cambios materiales
 - Decisión de continuidad, suspensión o reevaluación cuando corresponda
+- Indicadores DQ, incidencias y evidencia de remediación
 
 **Punto de revisión / salida:** Desviaciones e incidentes tienen responsable, plazo y tratamiento; los cambios de alcance vuelven a las etapas afectadas antes de liberar una nueva versión.
 
@@ -135,12 +145,14 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 | data-owner | Determina conservación de datos/artefactos conforme a la finalidad y obligación aplicable; no elimina por TTL evidencia productiva requerida. |
 | data-custodian | Revoca accesos, retira endpoints/jobs/índices y verifica eliminación o retención según política autorizada. |
 | risk-owner | Verifica riesgos residuales del retiro y dependencias abiertas. |
+| data-custodian | Coordinar revocación, archivo y disposición aprobada y preservar evidencia. |
 
 **Evidencia aplicable:**
 
 - Plan de cierre y dependencias verificadas
 - Evidencia de revocación, retención y cierre autorizado
 - Registro final de estado
+- Evidencia de retiro de datos, revocación, conservación y disposición
 
 **Punto de revisión / salida:** Sin consumidores no tratados; accesos retirados y conservación verificada. El motor registra, no borra datos automáticamente.
 
@@ -156,7 +168,7 @@ Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de 
 - `current-evidence`
 - `authorized-human-decision`
 
-Las aprobaciones del pack base son:
+Para soluciones IA, las aprobaciones por tier del pack base son (no aplican automáticamente a un dataset puro):
 
 | Tier | Roles de aprobación |
 |---|---|

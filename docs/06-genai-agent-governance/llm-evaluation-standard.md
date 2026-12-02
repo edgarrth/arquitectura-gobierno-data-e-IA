@@ -14,4 +14,8 @@ Ejemplo: pregunta de pagos por comercio. Se compara el resultado con SQL de refe
 
 ---
 
-**Vigencia y alcance.** Guía de implementación del framework AX 1.0.0 (candidato). Las obligaciones, IDs, umbrales y reglas de aplicabilidad se consultan en [el catálogo canónico](../03-risk/ai-controls-catalog.md) y en `framework/framework.json`. Los ejemplos y recomendaciones de diseño no constituyen requisitos oficiales ni aprobaciones.
+**Vigencia y alcance.** Guía de implementación del framework AX 1.0.1 (candidato). Las obligaciones, IDs, umbrales y reglas de aplicabilidad se consultan en [el catálogo canónico](../03-risk/ai-controls-catalog.md) y en `framework/framework.json`. Los ejemplos y recomendaciones de diseño no constituyen requisitos oficiales ni aprobaciones.
+
+## Límites de evaluación y trazabilidad
+
+RAG: separar relevancia de recuperación, afirmaciones respaldadas y pertinencia de respuesta; evaluación semántica requiere rúbrica y fuentes, no coincidencias de texto. Agentes: comparar llamadas esperadas/observadas, argumentos, permisos y recuperación. SQL: verificar exactitud del resultado contra datos de referencia y permisos efectivos; un SELECT por sí solo no garantiza lectura segura. ML: métrica según objetivo y costo de error; separar entrenamiento/test y drift. Series temporales: backtesting cronológico, evitar fuga y comparar con baseline naive; RL: episodios, estabilidad y restricciones, reward alto no compensa violaciones. Validar prompts con parseo/JSON Schema, límites y literales; regex arbitrarias no se ejecutan por defecto. Pruebas de ingeniería y seguridad se incorporan como evidencia autorizada; no ejecutar código de repositorio por defecto.

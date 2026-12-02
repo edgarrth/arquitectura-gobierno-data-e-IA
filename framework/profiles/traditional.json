@@ -2,7 +2,7 @@
   "schema_version": 1,
   "origin": "ax-extension",
   "framework_id": "ax-data-ai-governance",
-  "framework_version": "1.0.0",
+  "framework_version": "1.0.1",
   "scope": "operational-guidance-only",
   "policy_refs": [
     "AX-DATA-ACCESS",
@@ -24,7 +24,7 @@
   "artifact": "ai-release-pack",
   "id": "traditional",
   "title": "Perfil Traditional: revisiones formales por etapa",
-  "goal": "Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de gestión de riesgos. Adecuado cuando el delivery requiere expedientes por etapa, compras, dependencias externas o auditoría formal. Las vistas documentales se obtienen del mismo registro, no son fuentes de verdad adicionales.",
+  "goal": "Organizar la revisión y la responsabilidad por hitos sin crear otro sistema de gestión de riesgos. Adecuado cuando el delivery requiere expedientes por etapa, compras, dependencias externas o auditoría formal. Las vistas documentales se obtienen del mismo registro, no son fuentes de verdad adicionales. Los activos de datos sin IA utilizan su expediente de activo/producto y certificación interna cuando corresponda; la clasificación por tier y AI Release Pack son propios de soluciones IA. Consultar la guía de ciclo de vida de datos.",
   "rhythm": "Revisión al completar cada hito y ante cambios materiales. El AI System Owner coordina; las autoridades se determinan por el riesgo efectivo, no por la ceremonia ni por el título de un comité. Un hito de diseño no autoriza producción.",
   "stages": [
     {
@@ -43,12 +43,17 @@
         {
           "role": "risk-owner",
           "action": "Contrasta el contexto de riesgo con la política canónica y registra escalamiento, prohibiciones y cuestiones regulatorias pendientes."
+        },
+        {
+          "role": "data-owner",
+          "action": "Identificar y validar dominio, finalidad, owner/steward y consumidores del activo."
         }
       ],
       "evidence": [
         "AI System Card y referencia al inventario de activos",
         "Contexto de riesgo, tier calculado/efectivo y justificación de escalamiento",
-        "Riesgos abiertos y responsables"
+        "Riesgos abiertos y responsables",
+        "Registro de datos, dominio, CDE y faltantes aplicables"
       ],
       "exit": "Alcance y restricciones registrados; un uso prohibido se bloquea y un contexto incompleto no puede avanzar a release. El trabajo preliminar autorizado no equivale a aprobación.",
       "payments_example": "El agente de pagos es A1 y consulta indicadores. Impacto 3 con datos sensibles: T3 base, T2 efectivo. El dueño de pagos delimita comercios y propósito.",
@@ -78,12 +83,17 @@
         {
           "role": "risk-owner",
           "action": "Define tratamiento, responsables y criterios de revisión de riesgo residual."
+        },
+        {
+          "role": "data-steward",
+          "action": "Vincular CDE, glosario, calidad, clasificación, linaje, retención y contrato cuando aplique."
         }
       ],
       "evidence": [
         "Plan de controles referenciado por ID y hash del pack",
         "Diseño y decisiones necesarias; contrato semántico si aplica",
-        "Plan de evaluación, datos de prueba, criterios y estrategia de monitoreo/rollback"
+        "Plan de evaluación, datos de prueba, criterios y estrategia de monitoreo/rollback",
+        "Esquema, glosario, reglas DQ, linaje, retención y contrato cuando aplique"
       ],
       "exit": "Controles y método de evidencia definidos; los criterios faltantes impiden declarar la validación completa. No iniciar uso no autorizado de datos.",
       "payments_example": "Se diseña una vista Gold para tasa oficial y una vista Silver para investigar timeouts. Se prueban joins, permisos de comercio y acceso denegado a Exploratory.",
@@ -113,12 +123,17 @@
         {
           "role": "risk-owner",
           "action": "Reevalúa riesgo residual con los resultados y registra acciones abiertas."
+        },
+        {
+          "role": "data-engineer",
+          "action": "Ejecutar pruebas de datos y entregar resultados versionados; importar evidencia de controles no automatizados."
         }
       ],
       "evidence": [
         "Resultados de controles, evaluación, calidad y seguridad; referencias a artefactos",
         "Versiones/hashes de componentes y evidencia vigente",
-        "Riesgo residual y decisiones pendientes; excepciones autorizadas si aplican"
+        "Riesgo residual y decisiones pendientes; excepciones autorizadas si aplican",
+        "Resultados de datos y revisión de cobertura y dependencias"
       ],
       "exit": "Resultados adjudicados; evidencia faltante es pendiente y un control crítico fallido no queda compensado por promedios. No se declara release elegible si falta una condición canónica.",
       "payments_example": "Se prueba exactitud de SQL, tasa 2/3, acceso del comercio M001 y bloqueo de M002 para usuario no autorizado; se corrige el flujo Exploratory → AI Semantic antes de una nueva evaluación.",
@@ -144,12 +159,17 @@
         {
           "role": "release-approver",
           "action": "Decide sobre la versión exacta, luego de verificar las autoridades requeridas por tier, evidencia vigente y condiciones comunes. No confundir decisión registrada con permiso técnico."
+        },
+        {
+          "role": "data-owner",
+          "action": "Revisar el expediente de datos y tramitar la decisión institucional de publicación/certificación Gold según política."
         }
       ],
       "evidence": [
         "AI Release Pack único; estado de gate y faltantes",
         "Decisiones humanas verificadas, alcance, identidad, vigencia y segregación",
-        "Plan operativo, rollback probado cuando corresponde y referencia al despliegue"
+        "Plan operativo, rollback probado cuando corresponde y referencia al despliegue",
+        "Expediente de activo/producto y referencia a decisión/certificación de datos cuando aplica (AI Release Pack solo para IA)"
       ],
       "exit": "Solo una decisión humana autorizada, con las condiciones comunes satisfechas, permite liberar según el proceso institucional. T0 bloquea. Las autoridades de los tiers se consultan en la tabla canónica.",
       "payments_example": "Para el caso T2 se requiere security-owner, risk-owner y release-approver según el pack base; las pruebas sintéticas no son aprobaciones reales.",
@@ -179,12 +199,17 @@
         {
           "role": "auditor",
           "action": "Revisa expedientes y evidencia con alcance aprobado, sin sustituir ejecución ni autorización."
+        },
+        {
+          "role": "data-steward",
+          "action": "Revisar calidad, SLO, incidencias y cambios, con revalidación por impacto."
         }
       ],
       "evidence": [
         "Métricas operativas y cobertura; incidencias y remediaciones",
         "Evaluación de impacto y nueva evidencia si hay cambios materiales",
-        "Decisión de continuidad, suspensión o reevaluación cuando corresponda"
+        "Decisión de continuidad, suspensión o reevaluación cuando corresponda",
+        "Indicadores DQ, incidencias y evidencia de remediación"
       ],
       "exit": "Desviaciones e incidentes tienen responsable, plazo y tratamiento; los cambios de alcance vuelven a las etapas afectadas antes de liberar una nueva versión.",
       "payments_example": "Cambio de fórmula de tasa Gold: se identifica el agente afectado, se invalidan pruebas asociadas y se repite evaluación; no se oculta detrás de un promedio.",
@@ -210,12 +235,17 @@
         {
           "role": "risk-owner",
           "action": "Verifica riesgos residuales del retiro y dependencias abiertas."
+        },
+        {
+          "role": "data-custodian",
+          "action": "Coordinar revocación, archivo y disposición aprobada y preservar evidencia."
         }
       ],
       "evidence": [
         "Plan de cierre y dependencias verificadas",
         "Evidencia de revocación, retención y cierre autorizado",
-        "Registro final de estado"
+        "Registro final de estado",
+        "Evidencia de retiro de datos, revocación, conservación y disposición"
       ],
       "exit": "Sin consumidores no tratados; accesos retirados y conservación verificada. El motor registra, no borra datos automáticamente.",
       "payments_example": "Se deshabilita la identidad del agente de pagos y las vistas que eran exclusivas del agente tras revisar otros consumidores; se preserva el release pack según retención.",

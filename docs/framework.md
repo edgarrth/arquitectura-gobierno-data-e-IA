@@ -7,3 +7,7 @@ DAMA-DMBOK estructura conceptos de gestión; ISO/IEC 38505-1 gobierno organizaci
 Se aplica una sola clasificación de solución por impacto y escalamiento (T0 prohibido, T1 crítico, T2 alto, T3 medio, T4 bajo), distinta del riesgo individual probabilidad × impacto. Faltantes no son cero. Risk owner y validadores humanos deben aceptar riesgo residual. Los perfiles no cambian controles, thresholds ni aprobaciones. El catálogo contiene controles candidatos derivados y propios; umbrales de release nulos requieren aprobación antes de evaluar cumplimiento. No convertir referencias temáticas a regulaciones en obligaciones legales verificadas.
 
 Modelo federado recomendado: políticas corporativas y responsables por dominios; relacionar dominios y datos críticos con capacidades, sin equivalencias automáticas con BIAN o DDD. Registro de datos, producto/contrato cuando aplican, semántica, resultados de calidad, ficha IA y AI Release Pack son los únicos artefactos operativos. Los reportes se solicitan bajo demanda. Roles, políticas, aplicabilidad y evidencias se leen directamente del JSON.
+
+## Integración metodológica
+
+La [estrategia de datos](04-data-governance/data-governance-strategy.md) y el [mapa de operaciones](04-data-governance/data-gov-skill-operations.md) constituyen la guía de implementación para datos y para su integración con IA. Los documentos son conocimiento candidato, no un segundo motor.

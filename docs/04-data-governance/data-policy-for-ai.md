@@ -13,6 +13,10 @@ No almacenar secretos ni CVV en prompts, logs ni activos semánticos. Para PAN, 
 
 Fuentes para IA: Silver y Gold autorizados vía AI Semantic; repositorios documentales gobernados según autorización. Entrenamiento experimental en Exploratory con finalidad y TTL. Ver [arquitectura de datos](../12-reference-architecture/ai-data-architecture.md) y [privacidad](pii-protection-standard.md).
 
+## Flujo de acceso y protección aplicable a todos los usos
+
+Solicitar identidad/rol, activo/columnas, finalidad, duración, entorno y consumidores; owner confirma finalidad y clasificación; seguridad/custodio verifica política, mínimo privilegio, segregación, filtros y vigencia. Plataforma concede por canal autorizado y aporta evidencia efectiva (por ejemplo test positivo/negativo de permisos sin datos reales). Registrar la decisión referenciada; revocar al vencer o cambiar finalidad, responsable o versión. `access` comprueba declaración, `data-authorization` vincula decisión humana a hash; ninguna concede permisos. Para transferencias, soberanía y cloud, documentar jurisdicción, destinatarios, localización, evaluación contractual/legal y tratamiento antes de compartir. Ver [retención](data-retention-lifecycle.md).
+
 ---
 
-**Vigencia y alcance.** Guía de implementación del framework AX 1.0.0 (candidato). Las obligaciones, IDs, umbrales y reglas de aplicabilidad se consultan en [el catálogo canónico](../03-risk/ai-controls-catalog.md) y en `framework/framework.json`. Los ejemplos y recomendaciones de diseño no constituyen requisitos oficiales ni aprobaciones.
+**Vigencia y alcance.** Guía de implementación del framework AX 1.0.1 (candidato). Las obligaciones, IDs, umbrales y reglas de aplicabilidad se consultan en [el catálogo canónico](../03-risk/ai-controls-catalog.md) y en `framework/framework.json`. Los ejemplos y recomendaciones de diseño no constituyen requisitos oficiales ni aprobaciones.

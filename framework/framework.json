@@ -1,6 +1,6 @@
 {
   "id": "ax-data-ai-governance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "draft",
   "description": "Baseline candidato de gobierno de datos e IA. Mapeos temáticos derivados; ninguna aprobación o certificación implícita.",
   "controls": [
@@ -2078,7 +2078,7 @@
     {
       "id": "ax",
       "version": "1.0.0",
-      "url": "https://github.com/edgarrth/arquitectura-gobierno-IA",
+      "url": "https://github.com/edgarrth/arquitectura-gobierno-data-e-IA",
       "license": "original AX",
       "coverage": "extensiones propias, candidatas"
     }

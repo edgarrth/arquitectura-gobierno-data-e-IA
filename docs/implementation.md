@@ -21,3 +21,7 @@ Consultar [Traditional y Agile](13-perfiles/index.md): misma evaluación de ries
 ## Operación de las skills
 
 `framework plan` genera requisitos candidatos por activo y flujos permitidos, vinculados a la versión y hash; cada skill aplica sus responsabilidades. `ax-data-gov` congela el pack en nuevos expedientes y ofrece `semantic-check`, `semantic-context`, `exploratory-check`, `dependency-impact`, `quality-weighted`, `data-authorization`, `release-pack`. Evaluaciones previas conservan su alcance; no se reutilizan aprobaciones contra otra versión. Usar `framework import/diff/validate/activate/rollback` con JSON revisado. No es necesario mantener formatos obsoletos.
+
+## Gobierno integral de datos
+
+Consultar [estrategia y modelo operativo](04-data-governance/data-governance-strategy.md), [onboarding](04-data-governance/data-onboarding.md), [certificación](04-data-governance/data-certification.md), [MDM/RDM](04-data-governance/master-reference-data.md), [retención](04-data-governance/data-retention-lifecycle.md), [indicadores](04-data-governance/data-governance-kpis.md), [ciclo de vida y perfiles](04-data-governance/data-lifecycle-profiles.md) y [correspondencia con operaciones de ax-data-gov](04-data-governance/data-gov-skill-operations.md). El expediente de datos es distinto del AI Release Pack; no asignar tiers IA a datos puros.
