@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "source": "https://github.com/edgarrth/arquitectura-gobierno-IA",
+  "version": "1.1.0",
+  "framework_id": "ax-data-ai-governance",
+  "framework_version": "1.0.0",
+  "framework_hash": "5f6e6e4f4e69823fe2af83a619fd3bf5b004327081d56153de427c88728b97b5",
+  "documents": [
+    {
+      "path": "docs/01-strategy/ai-governance-charter.md",
+      "title": "Mandato, alcance y estrategia de gobierno",
+      "topic": "01-strategy",
+      "sha256": "f149bbfe65a96250310cc150e5ff6955501b72305bc32643e255a63c7babad6f",
+      "size": 2269
+    },
+    {
+      "path": "docs/01-strategy/ai-investment-prioritization.md",
+      "title": "Priorización de iniciativas y valor",
+      "topic": "01-strategy",
+      "sha256": "43526a4e04ecf9e68ed5382d836e04b4707f5924ce40f58e4989ceebbacca4f7",
+      "size": 2000
+    },
+    {
+      "path": "docs/01-strategy/ai-maturity-model.md",
+      "title": "Madurez y plan de mejora",
+      "topic": "01-strategy",
+      "sha256": "7c2e74b999827b10034213abfb4420adab5421a1b91efba8fc7d3e5e08ff53f0",
+      "size": 1678
+    },
+    {
+      "path": "docs/01-strategy/ai-roadmap.md",
+      "title": "Roadmap de implementación en 90 días",
+      "topic": "01-strategy",
+      "sha256": "cf8b1644de68bb56377fbbcdcb6c17b0bcceb66904cc726a6125fca2d2fb2dc5",
+      "size": 1947
+    },
+    {
+      "path": "docs/02-governance/ai-council-operating-model.md",
+      "title": "Instancias de decisión y cadencia",
+      "topic": "02-governance",
+      "sha256": "cbff001ec101308e0c0543216415008856c1af2f45dc9c475f14d0b8ce26f3b9",
+      "size": 1583
+    },
+    {
+      "path": "docs/02-governance/ai-decision-rights-raci.md",
+      "title": "Roles y derechos de decisión",
+      "topic": "02-governance",
+      "sha256": "3aa89407b379b8ba811d3cbbf0bea5bcf77f6be59be247b43ba939f48b7293d8",
+      "size": 2850
+    },
+    {
+      "path": "docs/02-governance/ai-ethics-principles.md",
+      "title": "Ética, transparencia y uso responsable",
+      "topic": "02-governance",
+      "sha256": "434e0797f88c338bfe06d9af5a006c63d63dac9ac6c40dd4e51930941b5777ea",
+      "size": 1514
+    },
+    {
+      "path": "docs/02-governance/ai-operating-model.md",
+      "title": "Modelo operativo federado y responsabilidades",
+      "topic": "02-governance",
+      "sha256": "b16628adb2da8081e1ae00fc07acc2912049479e5de180dccaca927ed8d89a84",
+      "size": 1660
+    },
+    {
+      "path": "docs/02-governance/ai-policy.md",
+      "title": "Política integrada de datos e IA",
+      "topic": "02-governance",
+      "sha256": "ecc3b634bede6c1846b2d9dbce6a1e254703c37e5d13891809c98fac8b1b55ed",
+      "size": 1691
+    },
+    {
+      "path": "docs/02-governance/ai-use-case-intake-process.md",
+      "title": "Intake y portafolio de datos e IA",
+      "topic": "02-governance",
+      "sha256": "b80c15c915f9ac5778238057c9af5e47ec8af457f5746a7cb573811f126fdcf4",
+      "size": 1773
+    },
+    {
+      "path": "docs/03-risk/ai-controls-catalog.md",
+      "title": "Catálogo canónico de controles",
+      "topic": "03-risk",
+      "sha256": "4da119a6877619daecbc0960e74a63c6769b4bc2e91274a3542f40c29e27e78c",
+      "size": 25231
+    },
+    {
+      "path": "docs/03-risk/ai-risk-framework.md",
+      "title": "Gestión de riesgos de datos e IA",
+      "topic": "03-risk",
+      "sha256": "24e3a3b6994c998aae75283f94811e145f0d26e229528ddeef100647fbacf15d",
+      "size": 1948
+    },
+    {
+      "path": "docs/03-risk/ai-risk-scoring-matrix.md",
+      "title": "Clasificación de solución y matriz de riesgos",
+      "topic": "03-risk",
+      "sha256": "daee34eceafcbce28b144c961cd776a6ec28f283610049e8bc4e9fafe539a64e",
+      "size": 2432
+    },
+    {
+      "path": "docs/03-risk/genai-risk-framework.md",
+      "title": "Riesgos específicos de GenAI y agentes",
+      "topic": "03-risk",
+      "sha256": "dadf0125a616f3d50c7bc9cab81928f4e4c5bcbe5f1d1dd0e638740723b341a1",
+      "size": 1630
+    },
+    {
+      "path": "docs/03-risk/mapeo-estandares.md",
+      "title": "Fuentes, metodología y políticas",
+      "topic": "03-risk",
+      "sha256": "f7ed842b559eb7092bf85db796cc282966bc84a4572fd5297b06e2f7fe3941ec",
+      "size": 4676
+    },
+    {
+      "path": "docs/03-risk/model-risk-management.md",
+      "title": "Gestión de riesgo de modelos (MRM)",
+      "topic": "03-risk",
+      "sha256": "072c725cd32061c63666c02d089811a97ff796fa5a9c985f6a28620a97054712",
+      "size": 1533
+    },
+    {
+      "path": "docs/04-data-governance/access-matrix.md",
+      "title": "Arquitectura, flujos y acceso canónicos",
+      "topic": "04-data-governance",
+      "sha256": "1dbe438879b20d29fc76476d307453edfcf68027d9ccb03d713fec92cc2f0c9f",
+      "size": 4932
+    },
+    {
+      "path": "docs/04-data-governance/data-domains.md",
+      "title": "Dominios, glosario y datos críticos",
+      "topic": "04-data-governance",
+      "sha256": "130f0bf08dd7975f4f2453e79917248b0fd87cc3c20a89475e3d608920457238",
+      "size": 1796
+    },
+    {
+      "path": "docs/04-data-governance/data-lineage-standard.md",
+      "title": "Linaje y análisis de impacto",
+      "topic": "04-data-governance",
+      "sha256": "c0b9b79c5e1ddcb2615df63df7e48d7dd91639f4b1feec9f889c0336966033ae",
+      "size": 1660
+    },
+    {
+      "path": "docs/04-data-governance/data-policy-for-ai.md",
+      "title": "Política de uso y protección de datos",
+      "topic": "04-data-governance",
+      "sha256": "0c7b5e6d944d5eeef18f9cb5f322ec6027a794aa27c0ccd7453d852d81225707",
+      "size": 1801
+    },
+    {
+      "path": "docs/04-data-governance/data-products-contracts.md",
+      "title": "Productos y contratos de datos",
+      "topic": "04-data-governance",
+      "sha256": "ba49e96ca3857574e03d23d84383500242a7f6bbe34823a2b6263be65aa2fdd6",
+      "size": 1604
+    },
+    {
+      "path": "docs/04-data-governance/data-quality-framework.md",
+      "title": "Calidad de datos: reglas y medición",
+      "topic": "04-data-governance",
+      "sha256": "fcf1cd467635396e15041f30e334be1da0c1442f3d8ada7136ace960ba1da3fc",
+      "size": 2254
+    },
+    {
+      "path": "docs/04-data-governance/dataset-registry.md",
+      "title": "Registro de activos y metadatos",
+      "topic": "04-data-governance",
+      "sha256": "abfd967d32c54c65e82e432416cdbb27efa29af65dbf1c582bc01a9607eac547",
+      "size": 1593
+    },
+    {
+      "path": "docs/04-data-governance/pii-protection-standard.md",
+      "title": "Privacidad y protección de datos sensibles",
+      "topic": "04-data-governance",
+      "sha256": "aefb2725c9c2355e848ef917de10ab04d67c04a97ad8b25a8c26e29c895e307d",
+      "size": 1490
+    },
+    {
+      "path": "docs/04-data-governance/quality-remediation.md",
+      "title": "Incidencias de calidad y remediación",
+      "topic": "04-data-governance",
+      "sha256": "850cc944c4d521da7b465c2ad844fd55d77002dc55b3f56fbadc3188feedca8a",
+      "size": 1368
+    },
+    {
+      "path": "docs/05-model-governance/bias-fairness-standard.md",
+      "title": "Equidad y evaluación de sesgos",
+      "topic": "05-model-governance",
+      "sha256": "f72ea1a4d230f596c4a0edc70ffc6161571acbb56b59c68a4f14014818ef223c",
+      "size": 1587
+    },
+    {
+      "path": "docs/05-model-governance/explainability-standard.md",
+      "title": "Explicabilidad y transparencia",
+      "topic": "05-model-governance",
+      "sha256": "61624e7a67d261c6f6e137f333e1e2a38c7381ee0182088c96dc6d773cf07823",
+      "size": 1595
+    },
+    {
+      "path": "docs/05-model-governance/feature-governance.md",
+      "title": "Features, datasets y reproducibilidad",
+      "topic": "05-model-governance",
+      "sha256": "964f8a87b7ea91a9e24fbb9baf536bdfff55d5fa90d64b30469b3578fb28c768",
+      "size": 1689
+    },
+    {
+      "path": "docs/05-model-governance/model-lifecycle.md",
+      "title": "Ciclo de vida de modelos y soluciones IA",
+      "topic": "05-model-governance",
+      "sha256": "89d796ec70322e36fba5ea4087cc5d07f2c43923a72cd688714e5d5d0acd4763",
+      "size": 1819
+    },
+    {
+      "path": "docs/05-model-governance/model-registry.md",
+      "title": "Registro de sistemas, modelos y componentes",
+      "topic": "05-model-governance",
+      "sha256": "5f080b99fc1bed5597ecec32b86342f8f6e13db5261af72d6f36c1d2c0986f87",
+      "size": 1690
+    },
+    {
+      "path": "docs/05-model-governance/model-validation.md",
+      "title": "Validación de modelos y criterios de liberación",
+      "topic": "05-model-governance",
+      "sha256": "7acdab12d3519964f0dccc03c3b6edf52ecff844695953e57a06de51283a8e04",
+      "size": 1819
+    },
+    {
+      "path": "docs/06-genai-agent-governance/agent-governance.md",
+      "title": "Gobierno de agentes, herramientas y autonomía",
+      "topic": "06-genai-agent-governance",
+      "sha256": "2592239848b58a5378be0a29ff6f626ee33275558928dd6e50074cd81acec907",
+      "size": 2293
+    },
+    {
+      "path": "docs/06-genai-agent-governance/guardrails-standard.md",
+      "title": "Guardrails y controles de ejecución",
+      "topic": "06-genai-agent-governance",
+      "sha256": "04a0aab9f33b6c0ff77e9228f40ba7b4d4d3b93cffd9fc22bb5fc7de15332e30",
+      "size": 1558
+    },
+    {
+      "path": "docs/06-genai-agent-governance/human-in-the-loop.md",
+      "title": "Supervisión humana y segregación de funciones",
+      "topic": "06-genai-agent-governance",
+      "sha256": "9bf971f94d6078d548f0a5d229df912bc1626f81e6cb21a26e231c86a036a4dc",
+      "size": 1660
+    },
+    {
+      "path": "docs/06-genai-agent-governance/llm-evaluation-standard.md",
+      "title": "Evaluación de LLM, RAG, SQL y agentes",
+      "topic": "06-genai-agent-governance",
+      "sha256": "f6bdfef16d0d22d1a193dc8899dc6556cff978ff49a9ff5a00c914ee57aa51b2",
+      "size": 1812
+    },
+    {
+      "path": "docs/06-genai-agent-governance/llm-governance.md",
+      "title": "Gobierno de LLM e IA generativa",
+      "topic": "06-genai-agent-governance",
+      "sha256": "019fea8315ca6316f8d5b4f4e7409a6682927f299ea917adc8211b56538525fe",
+      "size": 1534
+    },
+    {
+      "path": "docs/06-genai-agent-governance/prompt-governance.md",
+      "title": "Gobierno de prompts y configuración",
+      "topic": "06-genai-agent-governance",
+      "sha256": "1dab3ce7768058a0a65384bc00a7d2f935f5d4e3403dd9440e5fffee14983316",
+      "size": 1537
+    },
+    {
+      "path": "docs/06-genai-agent-governance/rag-governance.md",
+      "title": "Gobierno de RAG y conocimiento autorizado",
+      "topic": "06-genai-agent-governance",
+      "sha256": "003aa2b3dc971b2982b0341bae9d811fbf1ca88d7d6abeadcca8488e3fa0b8b2",
+      "size": 1719
+    },
+    {
+      "path": "docs/07-security/ai-security-standard.md",
+      "title": "Seguridad de sistemas IA",
+      "topic": "07-security",
+      "sha256": "207437172ae4bd93d88493820413b269289e5c8257ea567f67a14532c7ba6605",
+      "size": 1497
+    },
+    {
+      "path": "docs/07-security/prompt-injection-controls.md",
+      "title": "Inyección de instrucciones y pruebas adversariales",
+      "topic": "07-security",
+      "sha256": "fb33f15b735e5a5ca1df3f56709b11da5d61842363ed758885b3a8c5bf395df5",
+      "size": 1652
+    },
+    {
+      "path": "docs/07-security/secrets-and-keys.md",
+      "title": "Identidades, secretos y llaves",
+      "topic": "07-security",
+      "sha256": "dfefb08727f31c17af342b2fea21364b405dce7b7142d8d11082067c0eae4a1f",
+      "size": 1203
+    },
+    {
+      "path": "docs/07-security/third-party-ai-security.md",
+      "title": "Evaluación de proveedores y componentes de terceros",
+      "topic": "07-security",
+      "sha256": "1182595c275b9a6df96054708644644ba72d5bc38b2ab91feaf45c1a0d507f78",
+      "size": 1541
+    },
+    {
+      "path": "docs/08-modelops/ai-finops.md",
+      "title": "Costos de datos e IA (FinOps)",
+      "topic": "08-modelops",
+      "sha256": "60ab7b01b09f032c64ee21efd360999af0a88e9eededf3e42d5606b97c6d034c",
+      "size": 1491
+    },
+    {
+      "path": "docs/08-modelops/drift-management.md",
+      "title": "Drift, estabilidad y reentrenamiento",
+      "topic": "08-modelops",
+      "sha256": "895d88bc024756fc1add2c7af17cbb35f28df994989cf36295f39d660f99ac22",
+      "size": 1771
+    },
+    {
+      "path": "docs/08-modelops/llmops-standard.md",
+      "title": "ModelOps, LLMOps y Agentes en operación",
+      "topic": "08-modelops",
+      "sha256": "0cfdca40ce9d65d08e7dd38888d1b66b1f9b2970d417b7d15086ded446c9352f",
+      "size": 1392
+    },
+    {
+      "path": "docs/08-modelops/model-deployment-standard.md",
+      "title": "Despliegue, cambios y rollback",
+      "topic": "08-modelops",
+      "sha256": "7a1324c622d65dd2b62f043909936a284989f2c52fe216e677e99fc19131cb98",
+      "size": 1409
+    },
+    {
+      "path": "docs/08-modelops/monitoring-standard.md",
+      "title": "Monitoreo y señales de degradación",
+      "topic": "08-modelops",
+      "sha256": "d1286aead1e4fd7c6218b3426c72f423483283a7bdd9760cae7a9e90e5186b91",
+      "size": 1540
+    },
+    {
+      "path": "docs/08-modelops/slos-slas.md",
+      "title": "SLO, SLA y presupuesto de error",
+      "topic": "08-modelops",
+      "sha256": "64feaee1d9a604ce718532fb1b6a20ad2ad03d6c6db05286b0efa6d2c948d387",
+      "size": 1290
+    },
+    {
+      "path": "docs/09-audit-compliance/ai-incident-management.md",
+      "title": "Incidentes de datos e IA y runbook",
+      "topic": "09-audit-compliance",
+      "sha256": "407f66626ec0be12c396aae270ce569731a32218eb95e9e805205ad4fb061916",
+      "size": 1600
+    },
+    {
+      "path": "docs/09-audit-compliance/audit-framework.md",
+      "title": "Auditoría de gobierno de datos e IA",
+      "topic": "09-audit-compliance",
+      "sha256": "da47c1b336b71f00ef824537febf677925f104f638136640f882c35e09d21a99",
+      "size": 1596
+    },
+    {
+      "path": "docs/09-audit-compliance/evidence-requirements.md",
+      "title": "Evidencia, excepciones y AI Release Pack",
+      "topic": "09-audit-compliance",
+      "sha256": "23daca0ffc32108ae8698def9885211b261c7019ebba86a589e85c600a1654db",
+      "size": 1881
+    },
+    {
+      "path": "docs/09-audit-compliance/regulatory-mapping.md",
+      "title": "Aplicabilidad normativa y contractual",
+      "topic": "09-audit-compliance",
+      "sha256": "dc3dde4e119dd8d2ea929fa189e5e21d9920e974243d6620c28bb320496d8552",
+      "size": 1677
+    },
+    {
+      "path": "docs/10-kpis/ai-kpis.md",
+      "title": "Indicadores de gobierno y calidad",
+      "topic": "10-kpis",
+      "sha256": "059b92dc173abedc2fb9127969902f3f4e2d88a5ab2780210c08b09b14c71992",
+      "size": 1729
+    },
+    {
+      "path": "docs/10-kpis/governance-dashboard.md",
+      "title": "Dashboard de gobierno y seguimiento",
+      "topic": "10-kpis",
+      "sha256": "6e04b3a15d2edb51075abf8bc891248287783893b24e3a223e284ed2215ebceb",
+      "size": 1560
+    },
+    {
+      "path": "docs/10-kpis/value-realization.md",
+      "title": "Valor, costos y beneficios realizados",
+      "topic": "10-kpis",
+      "sha256": "ed02f947a6f6cacf97aadd9d5711c4c3caac61375df000246685db6d7307e16f",
+      "size": 1431
+    },
+    {
+      "path": "docs/12-reference-architecture/ai-data-architecture.md",
+      "title": "Arquitectura de datos: Medallion ampliada",
+      "topic": "12-reference-architecture",
+      "sha256": "ba4a9c35771ae5268c9fa13efc08a6f61bbcb4903713e494771f99a53ec920ce",
+      "size": 2753
+    },
+    {
+      "path": "docs/12-reference-architecture/ai-reference-architecture.md",
+      "title": "Arquitectura de referencia de soluciones IA",
+      "topic": "12-reference-architecture",
+      "sha256": "cb1318bd3eb3adfdccd22163f9a7cf7afc393114f52bbc657debb488d0d8d0c7",
+      "size": 1989
+    },
+    {
+      "path": "docs/12-reference-architecture/ai-semantic.md",
+      "title": "AI Semantic: contexto y acceso aprobado para IA",
+      "topic": "12-reference-architecture",
+      "sha256": "d1b20f6edde8b9bdbc6e16a8a7eb82be8883e60c14a40004abedd387eb8d8e19",
+      "size": 3373
+    },
+    {
+      "path": "docs/12-reference-architecture/exploratory.md",
+      "title": "Exploratory: experimentación y entrenamiento temporal",
+      "topic": "12-reference-architecture",
+      "sha256": "5fc3651e0c00938ce1f8acc175be0ab9f7cb32108b51f56bb40feb54b13ed491",
+      "size": 2184
+    },
+    {
+      "path": "docs/12-reference-architecture/genai-reference-architecture.md",
+      "title": "Arquitectura GenAI, RAG y agentes",
+      "topic": "12-reference-architecture",
+      "sha256": "ace6b4686625f1a28a8f29826d11a0f2fcad4ff3fdb37ec9e3b33326a3cc25a1",
+      "size": 1879
+    },
+    {
+      "path": "docs/12-reference-architecture/modelops-architecture.md",
+      "title": "Arquitectura de entrenamiento, serving y ModelOps",
+      "topic": "12-reference-architecture",
+      "sha256": "f92aff98a5877f57561cca92f29fa077bef37f078dbec8d7a3da9721ac24e07f",
+      "size": 1616
+    },
+    {
+      "path": "docs/13-perfiles/artefactos.md",
+      "title": "Artefactos operativos: generar solo lo aplicable",
+      "topic": "13-perfiles",
+      "sha256": "1fc2a0e8cb9288216b287df47b90fda13ec9f19909dbbf69765e6aae5581d621",
+      "size": 1563
+    },
+    {
+      "path": "docs/13-perfiles/traditional-agile.md",
+      "title": "Traditional y Agile: aplicación de un solo framework",
+      "topic": "13-perfiles",
+      "sha256": "085325bd8b75fb670eb3adea6e757c1786e52a3e742b2028e169735799edfb91",
+      "size": 1628
+    },
+    {
+      "path": "docs/examples/payments.md",
+      "title": "Ejemplo integral: gobierno de pagos y agente SQL",
+      "topic": "examples",
+      "sha256": "e88879a3d924d8af197ab781c66a4d9f35dfa38cf09c6967d90bea91b74ed741",
+      "size": 3191
+    },
+    {
+      "path": "docs/framework.md",
+      "title": "Marco canónico y precedencia",
+      "topic": "overview",
+      "sha256": "430f779a7096d5d70bccf8b7107ae9e088fd64a6c1489f22c9154c338fca65e8",
+      "size": 2197
+    },
+    {
+      "path": "docs/implementation.md",
+      "title": "Implementación operativa",
+      "topic": "overview",
+      "sha256": "d1253abe5638c4892415f78d7e42d490b45be16f8dbb7395f9bae0f47e558b42",
+      "size": 3287
+    },
+    {
+      "path": "docs/index.md",
+      "title": "Arquitectura de gobierno de datos e IA",
+      "topic": "overview",
+      "sha256": "fac0787d734094886a34d9b5627d3d8585f8f8e125f41f673010444da20d4ae2",
+      "size": 5993
+    }
+  ]
+}

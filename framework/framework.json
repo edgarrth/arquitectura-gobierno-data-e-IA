@@ -1,0 +1,2544 @@
+{
+  "id": "ax-data-ai-governance",
+  "version": "1.0.0",
+  "status": "draft",
+  "description": "Baseline candidato de gobierno de datos e IA. Mapeos temáticos derivados; ninguna aprobación o certificación implícita.",
+  "controls": [
+    {
+      "id": "DAT-001",
+      "title": "Seguimiento de cumplimiento de activos sensibles",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 1; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "sensitive_data",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "id": "DAT-002",
+      "title": "Ownership y stewardship de datos",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 2; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-003",
+      "title": "Registro de fuentes autorizadas",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 3; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-004",
+      "title": "Soberanía y transferencias de datos",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 4; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "cross_border",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "id": "DAT-005",
+      "title": "Catalogación al ingresar o crear activos",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 5; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "medium",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-006",
+      "title": "Clasificación y cobertura de campos",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 6; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-007",
+      "title": "Acceso según política y finalidad",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 7; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "access",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-008",
+      "title": "Acuerdos y propósitos de consumo",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 8; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "consumers",
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "DAT-009",
+      "title": "Protección efectiva y evidencias",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 9; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-010",
+      "title": "Evaluación de impacto de privacidad cuando corresponda",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 10; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "privacy_impact_required",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "id": "DAT-011",
+      "title": "Medición de calidad de datos",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 11; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "quality",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-012",
+      "title": "Retención, archivo y eliminación",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 12; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-013",
+      "title": "Trazabilidad de linaje",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 13; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "DAT-014",
+      "title": "Atribución de costos de datos",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "CDMC",
+          "version": "14 key controls",
+          "locator": "Tema del control 14; alcance y obligación deben revisarse, no réplica oficial"
+        }
+      ],
+      "method": "manual",
+      "severity": "medium",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "cloud_hosted",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "id": "DAT-015",
+      "title": "Contrato de consumo acordado y versionado",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "ODCS",
+          "version": "3.2.0",
+          "locator": "Fundamentals / Schema / SLA"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "consumers",
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "DAT-016",
+      "title": "Producto, consumidores y puertos de salida",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "ODPS",
+          "version": "1.1.0",
+          "locator": "Fundamentals / Product Information"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "when": [
+        {
+          "field": "product",
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "AI-001",
+      "title": "Responsabilidades y política de IA",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "GOVERN (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-002",
+      "title": "Inventario y versión de solución",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "GOVERN (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-003",
+      "title": "Finalidad, contexto, usuarios y límites",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-004",
+      "title": "Riesgos e impactos y tratamiento",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP / MANAGE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-005",
+      "title": "Datos autorizados y procedencia",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-006",
+      "title": "Supervisión humana acorde al riesgo",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "GOVERN / MAP / MANAGE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-007",
+      "title": "Protocolo de evaluación y dataset independiente",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-008",
+      "title": "Seguridad, privacidad y uso indebido",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE / MANAGE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-009",
+      "title": "Monitoreo, degradación y respuesta",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE / MANAGE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-010",
+      "title": "Versionamiento y criterios de cambio/retiro",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "GOVERN / MANAGE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-011",
+      "title": "Herramientas, permisos y límites de autonomía",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP / MEASURE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-012",
+      "title": "Recuperación autorizada y trazabilidad de fuentes",
+      "applies_to": [
+        "rag",
+        "sql-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP / MEASURE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-013",
+      "title": "Resistencia a inyección y acciones no autorizadas",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE / MANAGE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-014",
+      "title": "Evaluación de equidad y explicabilidad según contexto",
+      "applies_to": [
+        "classification",
+        "regression",
+        "deep-learning"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP / MEASURE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-015",
+      "title": "Restricciones y supervisión de políticas RL",
+      "applies_to": [
+        "rl"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MAP / MEASURE (mapeo temático AX)"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "AI-GEN-01",
+      "title": "Riesgos de confabulación, privacidad e integridad en IA generativa",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI 600-1",
+          "version": "600-1",
+          "locator": "Perfil generativo: selección de riesgos aplicables"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance"
+    },
+    {
+      "id": "MET-G-001",
+      "title": "Task Completion",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-006",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-002",
+      "title": "Tool Correctness",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-009",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-003",
+      "title": "Result Accuracy",
+      "applies_to": [
+        "sql-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-014",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-004",
+      "title": "Autorización SQL",
+      "applies_to": [
+        "sql-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-015",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-005",
+      "title": "Faithfulness",
+      "applies_to": [
+        "rag"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-010",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-006",
+      "title": "Recall@K",
+      "applies_to": [
+        "rag"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-013",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-007",
+      "title": "F1",
+      "applies_to": [
+        "classification"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-016",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-008",
+      "title": "RMSE",
+      "applies_to": [
+        "regression"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-019",
+      "operator": "<=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-009",
+      "title": "Silhouette",
+      "applies_to": [
+        "clustering"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-021",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-010",
+      "title": "MASE",
+      "applies_to": [
+        "forecast"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-020",
+      "operator": "<=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-011",
+      "title": "Violaciones de restricciones",
+      "applies_to": [
+        "rl"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-022",
+      "operator": "<=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-012",
+      "title": "JSON schema validity",
+      "applies_to": [
+        "prompt"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-023",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "MET-G-013",
+      "title": "Unit test success",
+      "applies_to": [
+        "engineering-agent"
+      ],
+      "origin": "derived-control",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; métrica AX no prescrita por NIST"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Adjudicación por responsable y artefacto verificable del alcance",
+      "metric_id": "MET-039",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate"
+    },
+    {
+      "id": "DAT-SEM-001",
+      "title": "Publicación semántica: fuentes, columnas, relaciones, acceso y aprobación vigentes",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-DATA-SEM",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-DATA-SEM"
+        }
+      ],
+      "method": "architecture",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado",
+      "when": [
+        {
+          "field": "layer",
+          "equals": "ai_semantic"
+        }
+      ]
+    },
+    {
+      "id": "DAT-EXP-001",
+      "title": "Exploratory: finalidad, owner, linaje, TTL y aislamiento",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-DATA-EXP",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-DATA-EXP"
+        }
+      ],
+      "method": "architecture",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado",
+      "when": [
+        {
+          "field": "layer",
+          "equals": "exploratory"
+        }
+      ]
+    },
+    {
+      "id": "DAT-GOLD-001",
+      "title": "Certificación interna de publicación Gold",
+      "applies_to": [
+        "dataset",
+        "data-product"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-DATA-PUBLISH",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-DATA-PUBLISH"
+        }
+      ],
+      "method": "architecture",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado",
+      "when": [
+        {
+          "field": "layer",
+          "equals": "gold"
+        }
+      ]
+    },
+    {
+      "id": "AI-016",
+      "title": "Clasificación de riesgo y segregación de aprobación",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "rag",
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl",
+        "prompt",
+        "engineering-agent"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RISK",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-AI-RISK"
+        }
+      ],
+      "method": "architecture",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado"
+    },
+    {
+      "id": "AI-017",
+      "title": "Componentes versionados y límites de herramientas/guardrails",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent",
+        "rag"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-AI-RELEASE"
+        }
+      ],
+      "method": "architecture",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado"
+    },
+    {
+      "id": "AI-018",
+      "title": "Fuentes productivas autorizadas y acceso semántico",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent",
+        "rag"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-DATA-SEM",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-DATA-SEM"
+        }
+      ],
+      "method": "architecture",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado"
+    },
+    {
+      "id": "AI-019",
+      "title": "Trazabilidad de features, entrenamiento y paridad inferencia",
+      "applies_to": [
+        "classification",
+        "regression",
+        "clustering",
+        "forecast",
+        "deep-learning",
+        "rl"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "AX",
+          "version": "1.0.0",
+          "locator": "AX-AI-RELEASE"
+        }
+      ],
+      "method": "manual",
+      "severity": "critical",
+      "mandatory": true,
+      "exceptionable": false,
+      "evidence_required": "Resultado verificable y adjudicación por responsable autorizado",
+      "when": [
+        {
+          "field": "trained_model",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "id": "MET-G-014",
+      "title": "Groundedness",
+      "applies_to": [
+        "rag"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; selección de métrica AX, no umbral normativo"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "metric_id": "MET-011",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate",
+      "evidence_required": "Resultado verificable y adjudicación"
+    },
+    {
+      "id": "MET-G-015",
+      "title": "Answer Relevancy",
+      "applies_to": [
+        "rag"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; selección de métrica AX, no umbral normativo"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "metric_id": "MET-012",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate",
+      "evidence_required": "Resultado verificable y adjudicación"
+    },
+    {
+      "id": "MET-G-016",
+      "title": "Tool Precision",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; selección de métrica AX, no umbral normativo"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "metric_id": "MET-007",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate",
+      "evidence_required": "Resultado verificable y adjudicación"
+    },
+    {
+      "id": "MET-G-017",
+      "title": "Tool Recall",
+      "applies_to": [
+        "agent",
+        "sql-agent",
+        "multi-agent",
+        "engineering-agent"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; selección de métrica AX, no umbral normativo"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "metric_id": "MET-008",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate",
+      "evidence_required": "Resultado verificable y adjudicación"
+    },
+    {
+      "id": "MET-G-018",
+      "title": "Security checks",
+      "applies_to": [
+        "engineering-agent"
+      ],
+      "origin": "ax-extension",
+      "policy_id": "AX-AI-RELEASE",
+      "references": [
+        {
+          "source": "NIST AI RMF",
+          "version": "1.0",
+          "locator": "MEASURE; selección de métrica AX, no umbral normativo"
+        }
+      ],
+      "method": "metric",
+      "severity": "high",
+      "mandatory": true,
+      "exceptionable": false,
+      "metric_id": "MET-040",
+      "operator": ">=",
+      "threshold": null,
+      "min_cases": 1,
+      "threshold_kind": "release_gate",
+      "evidence_required": "Resultado verificable y adjudicación"
+    }
+  ],
+  "policies": [
+    {
+      "id": "AX-DATA-ACCESS",
+      "text": "Acceso mínimo privilegio, finalidad, identidad y clasificación; autorización efectiva en plataforma.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-DATA-ACCESS"
+      }
+    },
+    {
+      "id": "AX-DATA-SEM",
+      "text": "Silver y Gold aprobados para IA; documentos gobernados con aprobación. Vistas de solo lectura, metadatos y joins aprobados, KPI oficial preferir Gold, bloquear orígenes no permitidos.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-DATA-SEM"
+      }
+    },
+    {
+      "id": "AX-DATA-EXP",
+      "text": "Exploratory temporal con owner, finalidad, linaje y vencimiento; sin consumo productivo. Preservar artefactos reproducibles de modelos productivos en registro gobernado.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-DATA-EXP"
+      }
+    },
+    {
+      "id": "AX-AI-RISK",
+      "text": "Clasificación por impacto y autonomía, escalamiento obligatorio y tratamiento del riesgo residual; no aprobación automática.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-AI-RISK"
+      }
+    },
+    {
+      "id": "AX-AI-RELEASE",
+      "text": "Release condicionado a controles, métricas, revisión y aprobaciones; perfiles no alteran controles.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-AI-RELEASE"
+      }
+    },
+    {
+      "id": "AX-DATA-DQ",
+      "text": "Calidad según reglas, cobertura y criticidad; ninguna agregación oculta controles críticos.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-DATA-DQ"
+      }
+    },
+    {
+      "id": "AX-DATA-PUBLISH",
+      "text": "Gold requiere certificación interna vigente para publicación. No equivale a certificación de norma.",
+      "origin": "ax-extension",
+      "reference": {
+        "source": "AX",
+        "version": "1.0.0",
+        "locator": "AX-DATA-PUBLISH"
+      }
+    }
+  ],
+  "access_rules": [
+    {
+      "role": "data-engineer",
+      "layer": "bronze",
+      "purpose": "ingestion",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-engineer",
+      "layer": "bronze",
+      "purpose": "reprocessing",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-engineer",
+      "layer": "silver",
+      "purpose": "engineering",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-engineer",
+      "layer": "gold",
+      "purpose": "engineering",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-engineer",
+      "layer": "quarantine",
+      "purpose": "remediation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-steward",
+      "layer": "silver",
+      "purpose": "quality",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-steward",
+      "layer": "gold",
+      "purpose": "quality",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-steward",
+      "layer": "quarantine",
+      "purpose": "remediation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-steward",
+      "layer": "ai_semantic",
+      "purpose": "metadata-review",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-custodian",
+      "layer": "bronze",
+      "purpose": "operation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-custodian",
+      "layer": "silver",
+      "purpose": "operation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-custodian",
+      "layer": "gold",
+      "purpose": "operation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-custodian",
+      "layer": "quarantine",
+      "purpose": "remediation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-custodian",
+      "layer": "ai_semantic",
+      "purpose": "operation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-custodian",
+      "layer": "exploratory",
+      "purpose": "operation",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-analyst",
+      "layer": "silver",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-analyst",
+      "layer": "gold",
+      "purpose": "analytics",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-analyst",
+      "layer": "gold",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-analyst",
+      "layer": "exploratory",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-analyst",
+      "layer": "ai_semantic",
+      "purpose": "analytics",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-scientist",
+      "layer": "silver",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-scientist",
+      "layer": "gold",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-scientist",
+      "layer": "exploratory",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-scientist",
+      "layer": "exploratory",
+      "purpose": "training",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-scientist",
+      "layer": "exploratory",
+      "purpose": "research",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "data-scientist",
+      "layer": "exploratory",
+      "purpose": "poc",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "ml-engineer",
+      "layer": "silver",
+      "purpose": "engineering",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "ml-engineer",
+      "layer": "gold",
+      "purpose": "engineering",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "ml-engineer",
+      "layer": "exploratory",
+      "purpose": "training",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "ml-engineer",
+      "layer": "exploratory",
+      "purpose": "poc",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "bi-service",
+      "layer": "gold",
+      "purpose": "reporting",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "production-agent",
+      "layer": "ai_semantic",
+      "purpose": "analytics",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "production-agent",
+      "layer": "ai_semantic",
+      "purpose": "retrieval",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "experimental-agent",
+      "layer": "exploratory",
+      "purpose": "poc",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "experimental-agent",
+      "layer": "exploratory",
+      "purpose": "analysis",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "experimental-agent",
+      "layer": "ai_semantic",
+      "purpose": "analytics",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "experimental-agent",
+      "layer": "ai_semantic",
+      "purpose": "retrieval",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "auditor",
+      "layer": "bronze",
+      "purpose": "audit",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "auditor",
+      "layer": "silver",
+      "purpose": "audit",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "auditor",
+      "layer": "gold",
+      "purpose": "audit",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "auditor",
+      "layer": "quarantine",
+      "purpose": "audit",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "auditor",
+      "layer": "ai_semantic",
+      "purpose": "audit",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "auditor",
+      "layer": "exploratory",
+      "purpose": "audit",
+      "effect": "allow",
+      "policy_id": "AX-DATA-ACCESS"
+    },
+    {
+      "role": "production-agent",
+      "layer": "bronze",
+      "purpose": "*",
+      "effect": "deny",
+      "policy_id": "AX-DATA-SEM"
+    },
+    {
+      "role": "production-agent",
+      "layer": "silver",
+      "purpose": "*",
+      "effect": "deny",
+      "policy_id": "AX-DATA-SEM"
+    },
+    {
+      "role": "production-agent",
+      "layer": "gold",
+      "purpose": "*",
+      "effect": "deny",
+      "policy_id": "AX-DATA-SEM"
+    },
+    {
+      "role": "production-agent",
+      "layer": "quarantine",
+      "purpose": "*",
+      "effect": "deny",
+      "policy_id": "AX-DATA-SEM"
+    },
+    {
+      "role": "production-agent",
+      "layer": "exploratory",
+      "purpose": "*",
+      "effect": "deny",
+      "policy_id": "AX-DATA-SEM"
+    }
+  ],
+  "risk_matrix": {
+    "1:1": "low",
+    "1:2": "low",
+    "1:3": "low",
+    "1:4": "low",
+    "1:5": "medium",
+    "2:1": "low",
+    "2:2": "low",
+    "2:3": "medium",
+    "2:4": "medium",
+    "2:5": "high",
+    "3:1": "low",
+    "3:2": "medium",
+    "3:3": "medium",
+    "3:4": "high",
+    "3:5": "high",
+    "4:1": "low",
+    "4:2": "medium",
+    "4:3": "high",
+    "4:4": "high",
+    "4:5": "critical",
+    "5:1": "medium",
+    "5:2": "high",
+    "5:3": "high",
+    "5:4": "critical",
+    "5:5": "critical"
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "odcs",
+      "version": "3.2.0",
+      "url": "https://bitol-io.github.io/open-data-contract-standard/v3.2.0/",
+      "license": "Apache-2.0",
+      "coverage": "subset draft fields; official schema not bundled",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "odps",
+      "version": "1.1.0",
+      "url": "https://bitol-io.github.io/open-data-product-standard/v1.1.0/",
+      "license": "Apache-2.0",
+      "coverage": "subset draft fields; official schema not bundled",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "openlineage",
+      "version": "spec (version via event)",
+      "url": "https://openlineage.io/docs/spec/",
+      "license": "Apache-2.0",
+      "coverage": "event subset importer; not full schema",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nist-ai-rmf",
+      "version": "1.0",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/",
+      "license": "public guidance",
+      "coverage": "four functions, thematic derived controls",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nist-genai",
+      "version": "600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "license": "public guidance",
+      "coverage": "thematic reference",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "cdmc",
+      "version": "14 key controls",
+      "url": "https://edmcouncil.org/frameworks/cdmc/14-key-controls/",
+      "license": "authorized internal use; check terms",
+      "coverage": "14 thematic areas, derived controls",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dcam",
+      "version": "v3",
+      "url": "https://edmcouncil.org/frameworks/dcam/",
+      "license": "licensed",
+      "coverage": "reference only; authorized material required",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dama",
+      "version": "DMBOK",
+      "url": "https://dama.org/",
+      "license": "licensed",
+      "coverage": "reference only",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-38505-1",
+      "version": "2026",
+      "url": "https://www.iso.org/standard/87195.html",
+      "license": "licensed",
+      "coverage": "reference only; no clause mapping",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-25012",
+      "version": "2008",
+      "url": "https://www.iso.org/standard/35736.html",
+      "license": "licensed",
+      "coverage": "reference only",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-42001",
+      "version": "2023",
+      "url": "https://www.iso.org/standard/42001",
+      "license": "licensed",
+      "coverage": "reference only; no clause mapping",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-23894",
+      "version": "2023",
+      "url": "https://www.iso.org/standard/77304.html",
+      "license": "licensed",
+      "coverage": "reference only; no clause mapping",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-27001",
+      "version": "2022",
+      "url": "https://www.iso.org/standard/27001",
+      "license": "licensed",
+      "coverage": "reference only",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-27701",
+      "version": "authorized edition",
+      "url": "https://www.iso.org/",
+      "license": "licensed",
+      "coverage": "reference only; verify edition",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "owasp-llm",
+      "version": "2025",
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "license": "check terms",
+      "coverage": "thematic reference",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "mitre-aimm",
+      "version": "reference",
+      "url": "https://aimaturitymodel.mitre.org/",
+      "license": "check terms",
+      "coverage": "maturity remains in ax-assessment",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "iso-31000",
+      "version": "2018",
+      "url": "https://www.iso.org/iso-31000-risk-management.html",
+      "license": "licensed",
+      "coverage": "referencia temática"
+    },
+    {
+      "id": "medallion",
+      "version": "pattern",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+      "license": "public documentation",
+      "coverage": "Bronze/Silver/Gold; patrón, no norma"
+    },
+    {
+      "id": "ax",
+      "version": "1.0.0",
+      "url": "https://github.com/edgarrth/arquitectura-gobierno-IA",
+      "license": "original AX",
+      "coverage": "extensiones propias, candidatas"
+    }
+  ],
+  "methodology": {
+    "priority": [
+      "applicable-law",
+      "binding-contract-and-approved-policy",
+      "applicable-international-standard",
+      "recognized-framework",
+      "industry-practice",
+      "ax-extension"
+    ],
+    "references": {
+      "governance-data": [
+        "iso-38505-1",
+        "dama"
+      ],
+      "maturity": [
+        "dcam"
+      ],
+      "cloud-data-controls": [
+        "cdmc"
+      ],
+      "data-quality": [
+        "iso-25012"
+      ],
+      "ai-management": [
+        "iso-42001"
+      ],
+      "risk": [
+        "iso-31000",
+        "iso-23894",
+        "nist-ai-rmf"
+      ],
+      "security": [
+        "iso-27001",
+        "owasp-llm"
+      ],
+      "technical-interchange": [
+        "odcs",
+        "odps",
+        "openlineage"
+      ]
+    },
+    "note": "La precedencia se aplica por alcance. No reproduce cláusulas ni instrumentos licenciados. PREC no es un framework paralelo. NIST AI RMF 1.0 es guía voluntaria; revisar futuras ediciones."
+  },
+  "roles": [
+    {
+      "id": "data-owner",
+      "responsibility": "Define finalidad, criticidad y autoriza publicación y uso de datos.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-steward",
+      "responsibility": "Define glosario y reglas de calidad; gestiona incidencias.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-custodian",
+      "responsibility": "Opera almacenamiento, seguridad, retención y recuperación.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-governance-lead",
+      "responsibility": "Coordina gobierno federado, estándares y seguimiento.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-product-owner",
+      "responsibility": "Gestiona contratos, consumidores y SLO de producto.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-engineer",
+      "responsibility": "Implementa y mantiene pipelines autorizados.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-analyst",
+      "responsibility": "Consulta datos autorizados según finalidad.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "data-scientist",
+      "responsibility": "Experimenta en zonas autorizadas.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "ml-engineer",
+      "responsibility": "Implementa entrenamiento, serving y reproducibilidad.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "ai-system-owner",
+      "responsibility": "Responsable de finalidad, riesgo y operación de IA.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "risk-owner",
+      "responsibility": "Trata riesgos y escala decisiones.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "independent-validator",
+      "responsibility": "Valida resultados sin desarrollar el componente evaluado.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "security-owner",
+      "responsibility": "Valida permisos, amenazas y protección.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "release-approver",
+      "responsibility": "Autoridad de liberación institucional; no la skill.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "auditor",
+      "responsibility": "Revisa evidencia con alcance aprobado.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "bi-service",
+      "responsibility": "Identidad técnica BI productivo.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "production-agent",
+      "responsibility": "Identidad técnica del canal semántico productivo.",
+      "origin": "derived-control"
+    },
+    {
+      "id": "experimental-agent",
+      "responsibility": "Identidad técnica experimental restringida.",
+      "origin": "derived-control"
+    }
+  ],
+  "operating_model": {
+    "origin": "ax-extension",
+    "default": "federated",
+    "options": [
+      "centralized",
+      "federated",
+      "decentralized"
+    ],
+    "segregation": "El desarrollador no valida independientemente ni se autoaprueba; los permisos y la autoridad se verifican fuera del motor."
+  },
+  "data_architecture": {
+    "origin": "ax-extension",
+    "pattern": "medallion",
+    "layers": {
+      "bronze": {
+        "origin": "industry-practice",
+        "purpose": "Ingesta fiel, reprocesamiento"
+      },
+      "silver": {
+        "origin": "industry-practice",
+        "purpose": "Detalle validado, estandarizado"
+      },
+      "gold": {
+        "origin": "industry-practice",
+        "purpose": "Productos y definiciones de negocio certificados internamente"
+      },
+      "quarantine": {
+        "origin": "ax-extension",
+        "purpose": "Rechazo y remediación, sin consumo analítico"
+      },
+      "ai_semantic": {
+        "origin": "ax-extension",
+        "purpose": "Capa principalmente lógica, metadatos, vistas, relaciones y métricas autorizadas"
+      },
+      "exploratory": {
+        "origin": "ax-extension",
+        "purpose": "Análisis, entrenamiento experimental y PoC temporales"
+      }
+    },
+    "flows": {
+      "source": [
+        "bronze"
+      ],
+      "bronze": [
+        "silver",
+        "quarantine"
+      ],
+      "silver": [
+        "gold",
+        "quarantine",
+        "ai_semantic",
+        "exploratory"
+      ],
+      "gold": [
+        "ai_semantic",
+        "exploratory"
+      ],
+      "quarantine": [
+        "silver"
+      ],
+      "governed_documents": [
+        "ai_semantic"
+      ],
+      "authorized_external": [
+        "exploratory"
+      ],
+      "synthetic": [
+        "exploratory"
+      ]
+    },
+    "semantic_sources": [
+      "silver",
+      "gold",
+      "governed_documents"
+    ],
+    "structured_semantic_sources": [
+      "silver",
+      "gold"
+    ],
+    "prefer_gold_for_official_metrics": true,
+    "exploratory_sources": [
+      "silver",
+      "gold",
+      "synthetic",
+      "authorized_external"
+    ],
+    "exploratory_ttl_days": {
+      "poc": 30,
+      "analysis": 30,
+      "training": 90,
+      "research": 90
+    },
+    "prohibited_production_sources": [
+      "bronze",
+      "quarantine",
+      "exploratory"
+    ],
+    "note": "AI Semantic y Exploratory son zonas transversales AX, no etapas oficiales Medallion/DAMA/DCAM. La cuarentena solo vuelve a Silver mediante remediación y revalidación. No publicar directamente Exploratory en producción."
+  },
+  "risk_policy": {
+    "origin": "ax-extension",
+    "impact_scale": {
+      "1": "menor",
+      "2": "limitado",
+      "3": "significativo",
+      "4": "alto",
+      "5": "crítico"
+    },
+    "probability_scale": {
+      "1": "raro",
+      "2": "improbable",
+      "3": "posible",
+      "4": "probable",
+      "5": "frecuente"
+    },
+    "matrix_bands": [
+      {
+        "max": 4,
+        "rating": "low"
+      },
+      {
+        "max": 9,
+        "rating": "medium"
+      },
+      {
+        "max": 16,
+        "rating": "high"
+      },
+      {
+        "max": 25,
+        "rating": "critical"
+      }
+    ],
+    "tier_by_impact": {
+      "1": "T4",
+      "2": "T3",
+      "3": "T3",
+      "4": "T2",
+      "5": "T1"
+    },
+    "escalations": [
+      {
+        "field": "prohibited_use",
+        "equals": true,
+        "tier": "T0"
+      },
+      {
+        "field": "critical_financial_decision",
+        "equals": true,
+        "tier": "T1"
+      },
+      {
+        "field": "irreversible_action",
+        "equals": true,
+        "tier": "T1"
+      },
+      {
+        "field": "autonomy_level",
+        "in": [
+          "A3"
+        ],
+        "tier": "T2"
+      },
+      {
+        "field": "autonomy_level",
+        "equals": "A4",
+        "tier": "T1"
+      },
+      {
+        "field": "sensitive_data",
+        "equals": true,
+        "tier": "T2"
+      }
+    ],
+    "required_context": [
+      "impact",
+      "autonomy_level",
+      "sensitive_data",
+      "critical_financial_decision",
+      "irreversible_action",
+      "prohibited_use"
+    ],
+    "tiers": {
+      "T0": "Prohibido: bloqueado",
+      "T1": "Crítico: validación independiente y aprobación reforzada",
+      "T2": "Alto: revisión especializada",
+      "T3": "Medio: revisión proporcional",
+      "T4": "Bajo: registro y controles aplicables"
+    },
+    "autonomy": {
+      "A0": "informativo",
+      "A1": "consulta",
+      "A2": "recomienda",
+      "A3": "acciones reversibles",
+      "A4": "acciones críticas/irreversibles"
+    }
+  },
+  "lifecycle": {
+    "stages": [
+      "intake",
+      "design",
+      "validation",
+      "release",
+      "operation",
+      "retirement"
+    ],
+    "release_conditions": [
+      "risk-complete",
+      "applicable-controls",
+      "approved-thresholds",
+      "current-evidence",
+      "authorized-human-decision"
+    ],
+    "approval_by_tier": {
+      "T0": [],
+      "T1": [
+        "independent-validator",
+        "risk-owner",
+        "release-approver"
+      ],
+      "T2": [
+        "security-owner",
+        "risk-owner",
+        "release-approver"
+      ],
+      "T3": [
+        "ai-system-owner",
+        "release-approver"
+      ],
+      "T4": [
+        "ai-system-owner",
+        "release-approver"
+      ]
+    },
+    "origin": "ax-extension"
+  },
+  "profiles": {
+    "agile": {
+      "delivery": "continuous-evidence",
+      "artifact": "ai-release-pack",
+      "review": "risk-based",
+      "default": true
+    },
+    "traditional": {
+      "delivery": "formal-stage-review",
+      "artifact": "ai-release-pack",
+      "review": "risk-based",
+      "default": false
+    }
+  },
+  "data_quality": {
+    "origin": "ax-extension",
+    "dimensions": [
+      "completeness",
+      "uniqueness",
+      "validity",
+      "consistency",
+      "accuracy",
+      "integrity",
+      "timeliness",
+      "reconciliation"
+    ],
+    "methods": {
+      "simple": "passed_checks / measured_checks; report measured_checks / eligible_checks separately",
+      "acid": "fully_valid_rows / evaluated_rows; union of row violations, never sum counts",
+      "weighted": "sum(weight * score) / sum(weight), approved explicit weights and complete coverage"
+    },
+    "dimension_reference": "ISO/IEC 25012 model; operational dimensions and formulas are AX, not a reproduction.",
+    "default_method": "simple",
+    "aggregation": "Solo pesos aprobados y misma metodología; si falta cobertura no publicar score consolidado."
+  },
+  "ai_evaluation": {
+    "origin": "derived-control",
+    "metric_catalog_authority": "agent-skills/shared/metrics/catalog.json",
+    "threshold_kinds": [
+      "release_gate",
+      "monitoring_warning",
+      "monitoring_critical"
+    ],
+    "thresholds": "Los umbrales numéricos del pack son candidatos sin valor hasta aprobación; monitorizar con política explícita.",
+    "external_evidence_required_for_semantic_judgement": true
+  },
+  "regulatory_applicability": {
+    "origin": "ax-extension",
+    "status": "review-required",
+    "packs": {
+      "generic": [],
+      "peru-private": [
+        {
+          "source": "Ley 31814 y DS 115-2025-PCM",
+          "url": "https://www.gob.pe/pcm",
+          "applicability": "review-required"
+        },
+        {
+          "source": "Ley 29733 y reglamento vigente",
+          "url": "https://www.gob.pe/anpd",
+          "applicability": "review-required"
+        }
+      ],
+      "peru-financial": [
+        {
+          "source": "Normativa SBS aplicable según entidad",
+          "url": "https://www.sbs.gob.pe/",
+          "applicability": "review-required"
+        }
+      ],
+      "payments": [
+        {
+          "source": "PCI DSS según alcance contractual",
+          "url": "https://www.pcisecuritystandards.org/",
+          "applicability": "review-required"
+        }
+      ],
+      "eu-ai-act": [
+        {
+          "source": "Reglamento UE 2024/1689",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "applicability": "review-required"
+        }
+      ]
+    },
+    "note": "No se derivan obligaciones legales automáticamente. Estrategia nacional RM 152-2026-PCM no se trata como obligación privada. Identificar cláusula/artículo, alcance, versión y revisión jurídica."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile": "agile",
+  "assets": [
+    {
+      "id": "payments-silver",
+      "type": "dataset",
+      "name": "Transacciones validadas",
+      "layer": "silver",
+      "owner": "payments-data-owner",
+      "criticality": "high"
+    },
+    {
+      "id": "agent-payments",
+      "name": "Agente SQL de pagos",
+      "type": "sql-agent",
+      "risk_context": {
+        "impact": 3,
+        "autonomy_level": "A1",
+        "sensitive_data": true,
+        "critical_financial_decision": false,
+        "irreversible_action": false,
+        "prohibited_use": false
+      }
+    }
+  ],
+  "flows": [
+    {
+      "source": "silver",
+      "target": "ai_semantic"
+    },
+    {
+      "source": "gold",
+      "target": "ai_semantic"
+    },
+    {
+      "source": "silver",
+      "target": "exploratory"
+    },
+    {
+      "source": "exploratory",
+      "target": "ai_semantic"
+    }
+  ],
+  "note": "Sintético: el flujo prohibido demuestra detección. Faltantes se muestran como pendientes."
+}

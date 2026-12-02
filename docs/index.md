@@ -1,125 +1,111 @@
-# Gobierno de IA Fintech Lite / Agile
+# Arquitectura de gobierno de datos e IA
 
-# Propósito
+Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.1.0; reglas ejecutables 1.0.0. La base es candidata hasta aprobación.
 
-Este repositorio es una versión liviana del framework de Gobierno de IA 
-para una empresa regulada. Mantiene los controles mínimos de IA responsable, seguridad, riesgo, auditoría y operación, pero reduce la documentación para que pueda ser implementada por squads ágiles sin crear una oficina burocrática.
+## Guía de inicio
 
-# Principios de diseño
+- [Marco canónico y precedencia](framework.md)
+- [Implementación operativa](implementation.md)
 
-| Principio | Aplicación práctica |
-|---|---|
-| Gobierno proporcional al riesgo | Tier 1 y 2 tienen revisión formal; Tier 3 y 4 usan fast track con evidencias mínimas. |
-| Documentación como producto | Cada documento debe ayudar a tomar una decisión, aprobar un release o demostrar control. |
-| Control embebido en el delivery | El squad completa el AI Release Pack durante discovery, build y release. |
-| Evidencia reutilizable | Un mismo registro sirve para gobierno, auditoría, ModelOps y compliance. |
-| Agilidad con accountability | Menos documentos, pero owners, decisiones y riesgos siempre trazables. |
+## Estrategia
 
-# Estructura mínima
+- [Mandato, alcance y estrategia de gobierno](01-strategy/ai-governance-charter.md)
+- [Priorización de iniciativas y valor](01-strategy/ai-investment-prioritization.md)
+- [Madurez y plan de mejora](01-strategy/ai-maturity-model.md)
+- [Roadmap de implementación en 90 días](01-strategy/ai-roadmap.md)
 
-```text
-gobierno-ia-fintech-lite/
-├── .github/workflows/pages.yml
-├── README.md
-├── mkdocs.yml
-├── requirements.txt
-├── scripts/
-│   └── generate_data_page.py
-└── docs/
-    ├── index.md
-    ├── 00-implementacion/
-    ├── 01-gobierno/
-    ├── 02-riesgo-controles/
-    ├── 03-data-model-genai/
-    ├── 04-operacion-auditoria/
-    ├── templates/
-    ├── data-simulada/
-    ├── diagrams/
-    ├── diagramas.md
-    └── datos-simulados.md
-```
+## Gobierno
 
-# Documentos core
+- [Instancias de decisión y cadencia](02-governance/ai-council-operating-model.md)
+- [Roles y derechos de decisión](02-governance/ai-decision-rights-raci.md)
+- [Ética, transparencia y uso responsable](02-governance/ai-ethics-principles.md)
+- [Modelo operativo federado y responsabilidades](02-governance/ai-operating-model.md)
+- [Política integrada de datos e IA](02-governance/ai-policy.md)
+- [Intake y portafolio de datos e IA](02-governance/ai-use-case-intake-process.md)
 
-| Documento | Reemplaza documentos del framework completo | Cuándo se usa |
-|---|---|---|
-| `politica-y-charter-ia-lite.md` | AI Policy, AI Governance Charter, Ethics Principles | Define reglas corporativas, usos permitidos/restringidos/prohibidos y autoridad mínima. |
-| `modelo-operativo-raci.md` | Operating Model, Council, RACI | Define roles, comité liviano y derechos de decisión. |
-| `intake-y-portfolio.md` | Use Case Intake, Roadmap, Prioritization | Registra, prioriza y mantiene inventario de casos IA. |
-| `clasificacion-riesgo-y-controles.md` | Risk Framework, Scoring Matrix, Controls Catalog | Calcula tier de riesgo y asigna controles mínimos. |
-| `mapeo-estandares.md` | Regulatory Mapping, Audit Framework | Mapea controles a NIST AI RMF, ISO 42001, EU AI Act, ISO 27001, PCI DSS, SR 11-7 y OWASP LLM. |
-| `data-model-governance.md` | Data Policy, Dataset Registry, Model Card, Validation Report | Consolida dataset card, model card lite y validación mínima. |
-| `genai-rag-agent-governance.md` | LLM, RAG, Prompt, Agent, Guardrails, HITL | Define controles para LLMs, RAG y agentes. |
-| `seguridad-modelops-evidencias.md` | Security Standard, Monitoring, Drift, Incident, Evidence | Define controles técnicos, monitoreo y evidencias de operación. |
-| `kpis-y-dashboard.md` | KPIs, Governance Dashboard, Value Realization | Dashboard ejecutivo y operativo. |
+## Riesgos y controles
 
-# Flujo agile propuesto
+- [Catálogo canónico de controles](03-risk/ai-controls-catalog.md)
+- [Gestión de riesgos de datos e IA](03-risk/ai-risk-framework.md)
+- [Clasificación de solución y matriz de riesgos](03-risk/ai-risk-scoring-matrix.md)
+- [Riesgos específicos de GenAI y agentes](03-risk/genai-risk-framework.md)
+- [Fuentes, metodología y políticas](03-risk/mapeo-estandares.md)
+- [Gestión de riesgo de modelos (MRM)](03-risk/model-risk-management.md)
 
-```mermaid
-flowchart TD
-    A[Idea de IA] --> B[Intake de 1 página]
-    B --> C[Risk Tier automático]
-    C --> D{Tier 1/2?}
-    D -- Sí --> E[AI Council liviano]
-    D -- No --> F[Fast Track AI Office]
-    E --> G[AI Release Pack]
-    F --> G
-    G --> H[Build con controles embebidos]
-    H --> I[Release Approval]
-    I --> J[Monitoreo y evidencia continua]
-```
+## Gobierno de datos
 
-# AI Release Pack mínimo
+- [Arquitectura, flujos y acceso canónicos](04-data-governance/access-matrix.md)
+- [Dominios, glosario y datos críticos](04-data-governance/data-domains.md)
+- [Linaje y análisis de impacto](04-data-governance/data-lineage-standard.md)
+- [Política de uso y protección de datos](04-data-governance/data-policy-for-ai.md)
+- [Productos y contratos de datos](04-data-governance/data-products-contracts.md)
+- [Calidad de datos: reglas y medición](04-data-governance/data-quality-framework.md)
+- [Registro de activos y metadatos](04-data-governance/dataset-registry.md)
+- [Privacidad y protección de datos sensibles](04-data-governance/pii-protection-standard.md)
+- [Incidencias de calidad y remediación](04-data-governance/quality-remediation.md)
 
-El `AI Release Pack` es el paquete único de evidencia para pasar a producción. Evita múltiples documentos separados.
+## Gobierno de modelos
 
-| Evidencia | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---:|---:|---:|---:|
-| Use Case Intake | Sí | Sí | Sí | Sí |
-| Risk Assessment | Sí | Sí | Sí | Sí, simple |
-| Data & Privacy Review | Sí | Sí | Si usa PII | No, salvo PII |
-| Model Card Lite o GenAI Card | Sí | Sí | Sí | Opcional |
-| Validación independiente | Sí | Según impacto | No | No |
-| Security Review | Sí | Sí | Sí | Básico |
-| Monitoring Plan | Sí | Sí | Sí | Básico |
-| Human Oversight | Sí | Sí | Si impacta cliente | No |
-| Evidence Log | Sí | Sí | Sí | Sí |
+- [Equidad y evaluación de sesgos](05-model-governance/bias-fairness-standard.md)
+- [Explicabilidad y transparencia](05-model-governance/explainability-standard.md)
+- [Features, datasets y reproducibilidad](05-model-governance/feature-governance.md)
+- [Ciclo de vida de modelos y soluciones IA](05-model-governance/model-lifecycle.md)
+- [Registro de sistemas, modelos y componentes](05-model-governance/model-registry.md)
+- [Validación de modelos y criterios de liberación](05-model-governance/model-validation.md)
 
-# Datos simulados incluidos
+## GenAI y agentes
 
-Los archivos CSV permiten iniciar un dashboard o cargar ejemplos a Jira, ServiceNow, GRC, Data Catalog, MLflow, Grafana o una wiki interna. Los registros simulan casos como fraude transaccional, scoring alternativo, RAG normativo, copiloto de atención, agente de conciliaciones, OCR KYC y predicción de mora temprana.
+- [Gobierno de agentes, herramientas y autonomía](06-genai-agent-governance/agent-governance.md)
+- [Guardrails y controles de ejecución](06-genai-agent-governance/guardrails-standard.md)
+- [Supervisión humana y segregación de funciones](06-genai-agent-governance/human-in-the-loop.md)
+- [Evaluación de LLM, RAG, SQL y agentes](06-genai-agent-governance/llm-evaluation-standard.md)
+- [Gobierno de LLM e IA generativa](06-genai-agent-governance/llm-governance.md)
+- [Gobierno de prompts y configuración](06-genai-agent-governance/prompt-governance.md)
+- [Gobierno de RAG y conocimiento autorizado](06-genai-agent-governance/rag-governance.md)
 
-# Cómo usarlo en una fintech
+## Seguridad
 
-1. Crear un repositorio interno con esta estructura.
-2. Definir un AI Office liviano: Arquitectura, Riesgos, Seguridad, Data, Legal/Compliance y Product.
-3. Registrar todos los casos en `docs/data-simulada/ai_use_cases.csv` o su equivalente real.
-4. Usar [AI Use Case Intake](templates/ai-use-case-intake.md) y [AI Risk Assessment](templates/ai-risk-assessment.md) desde discovery.
-5. Exigir el AI Release Pack solo al pasar a producción.
-6. Revisar mensualmente KPIs, incidentes, excepciones y modelos Tier 1/2.
+- [Seguridad de sistemas IA](07-security/ai-security-standard.md)
+- [Inyección de instrucciones y pruebas adversariales](07-security/prompt-injection-controls.md)
+- [Identidades, secretos y llaves](07-security/secrets-and-keys.md)
+- [Evaluación de proveedores y componentes de terceros](07-security/third-party-ai-security.md)
 
-# Reglas de actualización
+## ModelOps y operación
 
-| Cambio | Quién aprueba | Evidencia |
-|---|---|---|
-| Nuevo caso Tier 3/4 | AI Office | Intake + risk assessment |
-| Nuevo caso Tier 1/2 | AI Council | AI Release Pack |
-| Cambio de modelo productivo | Model Owner + AI Office | Model Card Lite + métricas |
-| Cambio de prompt crítico | Product Owner + Security | Prompt diff + evaluación |
-| Excepción de control | Risk Owner + AI Lead | Exception Request |
-| Incidente Sev1/Sev2 | AI Ops + CISO + Risk | Incident log + RCA |
+- [Costos de datos e IA (FinOps)](08-modelops/ai-finops.md)
+- [Drift, estabilidad y reentrenamiento](08-modelops/drift-management.md)
+- [ModelOps, LLMOps y Agentes en operación](08-modelops/llmops-standard.md)
+- [Despliegue, cambios y rollback](08-modelops/model-deployment-standard.md)
+- [Monitoreo y señales de degradación](08-modelops/monitoring-standard.md)
+- [SLO, SLA y presupuesto de error](08-modelops/slos-slas.md)
 
+## Auditoría y cumplimiento
 
-# Publicación en GitHub Pages
+- [Incidentes de datos e IA y runbook](09-audit-compliance/ai-incident-management.md)
+- [Auditoría de gobierno de datos e IA](09-audit-compliance/audit-framework.md)
+- [Evidencia, excepciones y AI Release Pack](09-audit-compliance/evidence-requirements.md)
+- [Aplicabilidad normativa y contractual](09-audit-compliance/regulatory-mapping.md)
 
-El repositorio incluye `.github/workflows/pages.yml`. En GitHub configura **Settings → Pages → Build and deployment → Source → GitHub Actions**. A partir de ese momento, cada `push` a `main` construye el sitio con MkDocs Material y lo publica automáticamente.
+## Indicadores y valor
 
-Para probarlo localmente:
+- [Indicadores de gobierno y calidad](10-kpis/ai-kpis.md)
+- [Dashboard de gobierno y seguimiento](10-kpis/governance-dashboard.md)
+- [Valor, costos y beneficios realizados](10-kpis/value-realization.md)
 
-```bash
-python -m venv .venv
-source .venv/bin/activate  # En Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python scripts/generate_data_page.py
-mkdocs serve
-```
+## Arquitecturas de referencia
+
+- [Arquitectura de datos: Medallion ampliada](12-reference-architecture/ai-data-architecture.md)
+- [Arquitectura de referencia de soluciones IA](12-reference-architecture/ai-reference-architecture.md)
+- [AI Semantic: contexto y acceso aprobado para IA](12-reference-architecture/ai-semantic.md)
+- [Exploratory: experimentación y entrenamiento temporal](12-reference-architecture/exploratory.md)
+- [Arquitectura GenAI, RAG y agentes](12-reference-architecture/genai-reference-architecture.md)
+- [Arquitectura de entrenamiento, serving y ModelOps](12-reference-architecture/modelops-architecture.md)
+
+## Perfiles y artefactos
+
+- [Artefactos operativos: generar solo lo aplicable](13-perfiles/artefactos.md)
+- [Traditional y Agile: aplicación de un solo framework](13-perfiles/traditional-agile.md)
+
+## Ejemplo integrado
+
+- [Ejemplo integral: gobierno de pagos y agente SQL](examples/payments.md)

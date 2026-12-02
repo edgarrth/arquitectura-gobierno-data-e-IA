@@ -1,4 +1,5 @@
-site/
-.venv/
 __pycache__/
 *.pyc
+.venv/
+ax-workspace/
+.ax-agents/
