@@ -7,7 +7,7 @@ import argparse, hashlib, json, re, sys, zipfile
 ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from framework import bundled, digest
 from build_profiles import generate_profiles
-VERSION='1.3.0'
+VERSION='1.3.1'
 SOURCE='https://github.com/edgarrth/arquitectura-gobierno-data-e-IA'
 GROUPS={'01-strategy':'Estrategia','02-governance':'Gobierno','03-risk':'Riesgos y controles','04-data-governance':'Gobierno de datos','05-model-governance':'Gobierno de modelos','06-genai-agent-governance':'GenAI y agentes','07-security':'Seguridad','08-modelops':'ModelOps y operación','09-audit-compliance':'Auditoría y cumplimiento','10-kpis':'Indicadores y valor','12-reference-architecture':'Arquitecturas de referencia','13-perfiles':'Perfiles y artefactos','examples':'Ejemplo integrado'}
 

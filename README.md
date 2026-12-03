@@ -1,6 +1,6 @@
 # Arquitectura de gobierno de datos e IA
 
-Framework de referencia para gobierno empresarial de datos e inteligencia artificial. Una sola rama `main`, perfiles Traditional y Agile sobre el mismo conjunto de reglas. **Conocimiento v1.3.0, framework ejecutable v1.0.1 (candidato)**. Las definiciones internacionales se distinguen de las extensiones AX. El repositorio puede utilizarse sin instalar agent-skills.
+Framework de referencia para gobierno empresarial de datos e inteligencia artificial. Una sola rama `main`, perfiles Traditional y Agile sobre el mismo conjunto de reglas. **Conocimiento v1.3.1, framework ejecutable v1.0.1 (candidato)**. Las definiciones internacionales se distinguen de las extensiones AX. El repositorio puede utilizarse sin instalar agent-skills.
 
 ## Base de conocimiento
 

@@ -18,3 +18,7 @@ Consolidación inicial: una fuente JSON para datos e IA, perfiles Traditional y 
 - Guías Traditional/Agile incorporan evidencia de datos y separan expediente de datos de AI Release Pack.
 - Renombrado de repositorio y procedencia; versión de framework 1.0.1 por cambio del hash del JSON, sin modificar controles ni políticas.
 - Snapshot sincronizado con agent-skills 1.37.0 / ax-data-gov 2.1.0.
+
+## Conocimiento 1.3.1 / framework 1.0.1
+
+- La guía operativa de ax-data-gov documenta la búsqueda y lectura de un pasaje con su revisión y localizador en la llm-wiki instalada.

@@ -1,6 +1,6 @@
 # Arquitectura de gobierno de datos e IA
 
-Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.3.0; reglas ejecutables 1.0.1. La base es candidata hasta aprobación.
+Framework canónico de políticas, controles y conocimiento para equipos de datos, IA y arquitectura. Una sola rama, dos perfiles de delivery. Versión de conocimiento 1.3.1; reglas ejecutables 1.0.1. La base es candidata hasta aprobación.
 
 ## Guía de inicio
 

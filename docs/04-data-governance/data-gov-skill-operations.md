@@ -24,7 +24,7 @@ La skill genera candidatos ODCS/ODPS (subconjuntos) y valida contra esquemas ofi
 
 ## Resolver una tarea
 
-1. Determinar ámbito, activo y perfil; buscar páginas pertinentes con `knowledge-sources search --source ax-governance --query "<tema>"` y abrir fragmentos con `knowledge-sources show --source ax-governance --document <ruta>`; citar documento, versión y hash.
+1. Determinar ámbito, activo y perfil. Desde la instalación de ax-data-gov, ejecutar `python3 scripts/ax_cli.py llm-wiki search --domain ax-governance --query "<tema>"`. Elegir un resultado y abrir el pasaje exacto con `python3 scripts/ax_cli.py llm-wiki show --id "<id>" --revision "<revision>" --locator "<locator>"`, sustituyendo los tres valores por los de ese resultado. Citar el ID del documento, la revisión, el localizador y la huella SHA-256.
 2. Obtener `framework plan --input caso.json` y leer el pack efectivo. El plan y la guía no sustituyen al reglamento corporativo ni a las obligaciones aplicables.
 3. Ejecutar únicamente operaciones locales disponibles y autorizadas; documentar qué se requiere de especialistas, plataforma o terceros. En un expediente usar la versión congelada del pack y revisar vigencia de evidencia. Conservar brechas explícitas.
 4. Mantener un solo registro por activo/versión y referencias a los artefactos pertinentes. No crear informes o templates sin uso.
