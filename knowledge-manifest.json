@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://github.com/edgarrth/arquitectura-gobierno-data-e-IA",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "framework_id": "ax-data-ai-governance",
   "framework_version": "1.0.1",
   "framework_hash": "1ac311ba45508cee6b2711e4aad759bf0799be6d1f72dd249cb306eb9c58854e",
@@ -143,8 +143,8 @@
       "path": "docs/04-data-governance/data-gov-skill-operations.md",
       "title": "Correspondencia de la metodología con ax-data-gov",
       "topic": "04-data-governance",
-      "sha256": "bc203e2e035646f9464a9aff547e47c408ece98d7a572ebd536618a34720fe02",
-      "size": 5612
+      "sha256": "5103366747aa5be4d4c8ea4470be89707d9d5c580ee216d82dfb697a048de1f6",
+      "size": 5804
     },
     {
       "path": "docs/04-data-governance/data-governance-kpis.md",
@@ -549,7 +549,7 @@
       "path": "docs/index.md",
       "title": "Arquitectura de gobierno de datos e IA",
       "topic": "overview",
-      "sha256": "5c11593383434412f0207a245ca3c47a660c30a875bed630daca352205c57525",
+      "sha256": "01e5738dbf8a157da715604edcb7d49b2495ff809ec48f551050e7bac5940215",
       "size": 6967
     }
   ]
